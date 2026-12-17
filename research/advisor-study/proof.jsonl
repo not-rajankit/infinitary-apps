@@ -1,0 +1,6 @@
+{"hash": "0245cac6589cae0d94d42e17c400e36613cde82c", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 4 passed (4)", "parent_summary": " Test Files 1 failed | 3 passed (4)", "error": null, "kept": true, "pool": "ranked_1file"}
+{"hash": "0a0d92fdf697b56704ed32a367d720b6b9614caa", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 1 passed (1)", "parent_summary": " Test Files 1 failed (1)", "error": null, "kept": true, "pool": "ranked_1file"}
+{"hash": "0afab42b9cd70da695a63122b23752aabe9bd8f2", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 1 passed (1)", "parent_summary": " Test Files 1 failed (1)", "error": null, "kept": true, "pool": "ranked_1file"}
+{"hash": "02db77c32d001dbd4adc8bc96b760bb853ddc14b", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 1 passed (1)", "parent_summary": " Test Files 1 failed (1)", "error": null, "kept": true, "pool": "ranked_3to4"}
+{"hash": "0610b1fb3685cdd572d8d03de57bfebe5e34f23b", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 1 passed (1)", "parent_summary": " Test Files 1 failed (1)", "error": null, "kept": true, "pool": "ranked_3to4"}
+{"hash": "061e0cd6d95ff0abcf03e9ec93099918566030ce", "fix_exit": 0, "parent_exit": 1, "fix_summary": " Test Files 2 passed (2)", "parent_summary": " Test Files 2 failed (2)", "error": null, "kept": true, "pool": "ranked_3to4"}

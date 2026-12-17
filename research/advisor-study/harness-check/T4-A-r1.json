@@ -1,0 +1,29 @@
+{
+ "task": "T4",
+ "setup": "A",
+ "rep": 1,
+ "claudeVersion": "2.1.326 (Claude Code)",
+ "model": "claude-sonnet-5-5",
+ "advisor": false,
+ "dry": true,
+ "ending": "stuck",
+ "capped": null,
+ "loop": false,
+ "claim": "none",
+ "heldOutExit": 1,
+ "relatedExit": 0,
+ "relatedCheck": {
+  "failedInBatch": [],
+  "passedAlone": [],
+  "failingWithRealFix": [],
+  "regressions": []
+ },
+ "relatedMs": 0,
+ "durationMs": 0,
+ "turns": null,
+ "advisorCalls": 0,
+ "modelUsage": null,
+ "totalCostUsd": null,
+ "resultSubtype": null,
+ "changedFiles": []
+}

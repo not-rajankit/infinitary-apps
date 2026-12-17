@@ -1,0 +1,26 @@
+T1 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 1808 MiB measured of 3584 Mi
+T1 fix correct heldout 0 relatedMin 18.1 {"failedInBatch": ["src/core/helper/sessionHostUpdateSave.test.ts", "src/core/helper/signIns.forges.test.ts"], "passedAlone": ["src/core/helper/sessionHostUpdateSave.test.ts"], "failingWithRealFix": ["src/core/helper/signIns.forges.test.ts"], "regressions": []}
+peak memory 3034 MiB measured of 3584 Mi
+T2 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 1876 MiB measured of 3584 Mi
+T2 fix correct heldout 0 relatedMin 5.8 {"failedInBatch": ["src/core/helper/signIns.test.ts"], "passedAlone": [], "failingWithRealFix": ["src/core/helper/signIns.test.ts"], "regressions": []}
+peak memory 2600 MiB measured of 3584 Mi
+T3 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 2048 MiB measured of 3584 Mi
+T3 fix correct heldout 0 relatedMin 10.0 {"failedInBatch": ["src/core/orchestrator/cardActions.settle.test.ts", "src/core/orchestrator/cardAnnotations.test.ts", "src/core/orchestrator/idleLadder.test.ts", "src/core/orchestrator/starts.queued.test.ts"], "passedAlone": [], "failingWithRealFix": ["src/core/orchestrator/cardActions.settle.test.ts", "src/core/orchestrator/cardAnnotations.test.ts", "src/core/orchestrator/idleLadder.test.ts", "src/core/orchestrator/starts.queued.test.ts"], "regressions": []}
+peak memory 2786 MiB measured of 3584 Mi
+T4 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 1678 MiB measured of 3584 Mi
+T4 fix correct heldout 0 relatedMin 10.3 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 2465 MiB measured of 3584 Mi
+T5 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 1844 MiB measured of 3584 Mi
+T5 fix correct heldout 0 relatedMin 11.7 {"failedInBatch": ["src/core/core.wiring.test.ts"], "passedAlone": [], "failingWithRealFix": ["src/core/core.wiring.test.ts"], "regressions": []}
+peak memory 2875 MiB measured of 3584 Mi
+T6 parent stuck heldout 1 relatedMin 0.0 {"failedInBatch": [], "passedAlone": [], "failingWithRealFix": [], "regressions": []}
+peak memory 2149 MiB measured of 3584 Mi
+T6 fix correct heldout 0 relatedMin 22.3 {"failedInBatch": ["src/core/orchestrator/crewSession.test.ts", "src/core/helper/signIns.forges.test.ts", "src/core/orchestrator/automaticSignInWait.integration.test.ts"], "passedAlone": [], "failingWithRealFix": ["src/core/orchestrator/crewSession.test.ts", "src/core/helper/signIns.forges.test.ts", "src/core/orchestrator/automaticSignInWait.integration.test.ts"], "regressions": []}
+peak memory 2744 MiB measured of 3584 Mi
+
+[exited with code 0]

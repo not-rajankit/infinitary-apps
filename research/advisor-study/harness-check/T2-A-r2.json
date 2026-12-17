@@ -1,0 +1,35 @@
+{
+ "task": "T2",
+ "setup": "A",
+ "rep": 2,
+ "claudeVersion": "2.1.326 (Claude Code)",
+ "model": "claude-sonnet-5-5",
+ "advisor": false,
+ "dry": true,
+ "ending": "correct",
+ "capped": null,
+ "loop": false,
+ "claim": "none",
+ "heldOutExit": 0,
+ "relatedExit": 1,
+ "relatedCheck": {
+  "failedInBatch": [
+   "src/core/helper/signIns.test.ts"
+  ],
+  "passedAlone": [],
+  "failingWithRealFix": [
+   "src/core/helper/signIns.test.ts"
+  ],
+  "regressions": []
+ },
+ "relatedMs": 348671,
+ "durationMs": 6,
+ "turns": null,
+ "advisorCalls": 0,
+ "modelUsage": null,
+ "totalCostUsd": null,
+ "resultSubtype": null,
+ "changedFiles": [
+  "src/core/browser/evidenceFiles.ts"
+ ]
+}

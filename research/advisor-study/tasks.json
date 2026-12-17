@@ -1,0 +1,106 @@
+{
+ "rule": "see select_tasks.py",
+ "tasks": [
+  {
+   "id": "T1",
+   "group": "1 file",
+   "fix": "0245cac6589cae0d94d42e17c400e36613cde82c",
+   "parent": "0245cac6589cae0d94d42e17c400e36613cde82c^",
+   "date": "2026-12-11T19:01:52-08:00",
+   "subject": "fix(accounts): read a new account's health from its stored credential",
+   "src": [
+    "src/core/pi/piAccountBackend.ts"
+   ],
+   "held_out_tests": [
+    "src/core/accounts/claudeAccounts.test.ts",
+    "src/core/pi/accountVault.test.ts",
+    "src/core/pi/piAccountBackend.health.test.ts",
+    "src/core/pi/piAccountBackend.test.ts"
+   ],
+   "prompt": "fix(accounts): read a new account's health from its stored credential\n\nApp change: an account's health now reads the credential its store holds, so an account just added no longer reads as signed out for its first half minute.\n\nA new test builds the same lag without relying on timing and fails on the old health read.\n\nA release note describes the fix."
+  },
+  {
+   "id": "T2",
+   "group": "1 file",
+   "fix": "0a0d92fdf697b56704ed32a367d720b6b9614caa",
+   "parent": "0a0d92fdf697b56704ed32a367d720b6b9614caa^",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(browser): say when an unfinished download's partial file could not be removed",
+   "src": [
+    "src/core/browser/evidenceFiles.ts"
+   ],
+   "held_out_tests": [
+    "src/core/browser/taskBrowsers.actions.test.ts"
+   ],
+   "prompt": "fix(browser): say when an unfinished download's partial file could not be removed\n\nA crewmate whose browser download did not finish now learns when its partial file could not be removed, and where that file is.\n\nThe warning log records why the removal failed."
+  },
+  {
+   "id": "T3",
+   "group": "1 file",
+   "fix": "0afab42b9cd70da695a63122b23752aabe9bd8f2",
+   "parent": "0afab42b9cd70da695a63122b23752aabe9bd8f2^",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(orchestrator): keep reports whose katakana words carry the long-vowel mark",
+   "src": [
+    "src/core/orchestrator/reportPlausibility.ts"
+   ],
+   "held_out_tests": [
+    "src/core/orchestrator/reportPlausibility.test.ts"
+   ],
+   "prompt": "fix(orchestrator): keep reports whose katakana words carry the long-vowel mark\n\nA crewmate's report with Japanese katakana words now reaches the first mate, whether it quotes them or is written in Japanese.\n\nA letter Unicode files under no script, such as the long-vowel mark, the halfwidth sound marks, the Arabic tatweel or the micro sign, now takes the writing system of the letters beside it.\n\nA word that really mixes unrelated alphabets, such as a Cyrillic letter inside a Latin word, is still refused."
+  },
+  {
+   "id": "T4",
+   "group": "3-4 files",
+   "fix": "02db77c32d001dbd4adc8bc96b760bb853ddc14b",
+   "parent": "02db77c32d001dbd4adc8bc96b760bb853ddc14b^",
+   "date": "2026-12-14T06:35:18-08:00",
+   "subject": "fix(helper): ask the user's systemd whether a package computer can keep its own copy",
+   "src": [
+    "src/core/helper/packageCopy.ts",
+    "src/core/helper/run.ts",
+    "src/core/helper/runUpdates.ts",
+    "src/core/helper/update.ts"
+   ],
+   "held_out_tests": [
+    "src/core/helper/packageCopy.test.ts"
+   ],
+   "prompt": "fix(helper): ask the user's systemd whether a package computer can keep its own copy\n\nA package computer now runs its sandbox and FUSE checks as a transient unit of the user's own systemd, where its kept copy would start, instead of inside the package's AppArmor profile.\n\nWhere that unit cannot make a user namespace, it says it keeps no copy, so its home offers the package update instead of sending an AppImage that cannot start.\n\nEach answer goes to the computer's own work log with its reason; a hello reuses an answer for up to an hour, while the home's check before sending and an update order ask again."
+  },
+  {
+   "id": "T5",
+   "group": "3-4 files",
+   "fix": "0610b1fb3685cdd572d8d03de57bfebe5e34f23b",
+   "parent": "0610b1fb3685cdd572d8d03de57bfebe5e34f23b^",
+   "date": "2026-12-09T16:12:24-08:00",
+   "subject": "fix(firstmate): count a thread answer for the steered message it names",
+   "src": [
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTaskTools.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ],
+   "held_out_tests": [
+    "src/core/orchestrator/firstmateAgent.steeredThreadAnswer.test.ts"
+   ],
+   "prompt": "fix(firstmate): count a thread answer for the steered message it names\n\nAn answer the first mate writes in a card's thread now counts for the message it answers, even when that message arrived mid-turn and its read is reported only when the turn ends.\n\nA message handed back unread still keeps none of that turn's answers, so it is served again."
+  },
+  {
+   "id": "T6",
+   "group": "3-4 files",
+   "fix": "061e0cd6d95ff0abcf03e9ec93099918566030ce",
+   "parent": "061e0cd6d95ff0abcf03e9ec93099918566030ce^",
+   "date": "2026-12-04T17:16:58-08:00",
+   "subject": "fix(cards): show the first mate's answer to a typed message beside a crewmate's card",
+   "src": [
+    "src/core/orchestrator/firstmateTools.ts",
+    "src/core/pi/cardLint.ts",
+    "src/core/prompts/contract-revisions/answer-beside-a-crewmates-card.md"
+   ],
+   "held_out_tests": [
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts",
+    "src/core/pi/cardLint.test.ts"
+   ],
+   "prompt": "fix(cards): show the first mate's answer to a typed message beside a crewmate's card\n\nApp change: a first mate card that declares it answers a message typed in the main message box now shows as its own card, beside the crewmate's card.\n\nApp change: in such a turn, the refusal tells the first mate to send the card again with answering true, so a retry passes.\n\nA second card that answers no typed message, or a message typed under a card, is still refused as before."
+  }
+ ]
+}

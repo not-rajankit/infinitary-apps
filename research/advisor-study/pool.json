@@ -1,0 +1,2698 @@
+{
+ "pool_total": 175,
+ "pool_1file": 59,
+ "pool_3to4": 66,
+ "pool_2file_excluded": 50,
+ "ranked_1file": [
+  {
+   "hash": "0245cac6589cae0d94d42e17c400e36613cde82c",
+   "date": "2026-12-11T19:01:52-08:00",
+   "subject": "fix(accounts): read a new account's health from its stored credential",
+   "src": [
+    "src/core/pi/piAccountBackend.ts"
+   ],
+   "tests": [
+    "src/core/accounts/claudeAccounts.test.ts",
+    "src/core/pi/accountVault.test.ts",
+    "src/core/pi/piAccountBackend.health.test.ts",
+    "src/core/pi/piAccountBackend.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/new-account-reads-signed-in.json",
+    "src/core/accounts/claudeAccounts.test.ts",
+    "src/core/pi/accountVault.test.ts",
+    "src/core/pi/piAccountBackend.health.test.ts",
+    "src/core/pi/piAccountBackend.test.ts",
+    "src/core/pi/piAccountBackend.ts"
+   ]
+  },
+  {
+   "hash": "0a0d92fdf697b56704ed32a367d720b6b9614caa",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(browser): say when an unfinished download's partial file could not be removed",
+   "src": [
+    "src/core/browser/evidenceFiles.ts"
+   ],
+   "tests": [
+    "src/core/browser/taskBrowsers.actions.test.ts"
+   ],
+   "all": [
+    "docs/task-browser.md",
+    "release-notes/changes/unfinished-download-left-behind.json",
+    "src/core/browser/evidenceFiles.ts",
+    "src/core/browser/taskBrowsers.actions.test.ts"
+   ]
+  },
+  {
+   "hash": "0afab42b9cd70da695a63122b23752aabe9bd8f2",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(orchestrator): keep reports whose katakana words carry the long-vowel mark",
+   "src": [
+    "src/core/orchestrator/reportPlausibility.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/reportPlausibility.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/report-katakana-long-vowel.json",
+    "src/core/orchestrator/reportPlausibility.test.ts",
+    "src/core/orchestrator/reportPlausibility.ts"
+   ]
+  },
+  {
+   "hash": "1ae6736cd65d9e69460721f5bd3416b23482fa13",
+   "date": "2026-12-09T05:10:45Z",
+   "subject": "fix(integrations): run a reader's Google read the captain saved at Always allow",
+   "src": [
+    "src/core/integrations/service.ts"
+   ],
+   "tests": [
+    "src/core/integrations/providers/google/googleAsks.test.ts",
+    "src/core/integrations/providers/google/googleAsksRule.test.ts"
+   ],
+   "all": [
+    "docs/integrations.md",
+    "release-notes/changes/reader-google-always-allowed-reads.json",
+    "src/core/integrations/providers/google/googleAsks.test.ts",
+    "src/core/integrations/providers/google/googleAsksRule.test.ts",
+    "src/core/integrations/service.ts"
+   ]
+  },
+  {
+   "hash": "1e42446db96be6abb3155eee31ba57e79148545c",
+   "date": "2026-12-11T10:13:01-08:00",
+   "subject": "fix(custom-api): reserve prompt and prompt_cache_retention in a connection file's request fields",
+   "src": [
+    "src/shared/customApi.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiRequestFields.test.ts"
+   ],
+   "all": [
+    "docs/custom-api.md",
+    "release-notes/changes/connection-file-request-fields.json",
+    "src/core/pi/customApiRequestFields.test.ts",
+    "src/shared/customApi.ts"
+   ]
+  },
+  {
+   "hash": "2860fa34ae8a2f00a6bd3d10bce8c98f934ab1d4",
+   "date": "2026-11-22T21:48:26-08:00",
+   "subject": "fix(standby): take the home's own write of the copies list as a change at once",
+   "src": [
+    "src/core/standby/stream.ts"
+   ],
+   "tests": [
+    "src/core/standby/standby.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "release-notes/changes/standby-list-own-write.json",
+    "src/core/standby/standby.test.ts",
+    "src/core/standby/stream.ts"
+   ]
+  },
+  {
+   "hash": "2bb8008e2a5c6100433e639529caafd0c99557cd",
+   "date": "2026-12-04T17:16:58-08:00",
+   "subject": "fix(integrations): a Gmail reply names its subject, so Gmail asks once per send",
+   "src": [
+    "src/core/integrations/providers/google/gmail.ts"
+   ],
+   "tests": [
+    "src/core/integrations/providers/google/gmail.test.ts",
+    "src/core/integrations/providers/google/googleIntegration.test.ts",
+    "src/core/integrations/providers/google/googleMcp.test.ts"
+   ],
+   "all": [
+    "docs/integrations.md",
+    "release-notes/changes/gmail-reply-one-question.json",
+    "src/core/integrations/providers/google/gmail.test.ts",
+    "src/core/integrations/providers/google/gmail.ts",
+    "src/core/integrations/providers/google/googleIntegration.test.ts",
+    "src/core/integrations/providers/google/googleMcp.test.ts"
+   ]
+  },
+  {
+   "hash": "3531e3c80ff81cd122178e4b17de8940482f885f",
+   "date": "2026-12-05T10:41:54-08:00",
+   "subject": "fix(cards): find a Greek word in a card whatever its final sigma",
+   "src": [
+    "src/shared/cardFind.ts"
+   ],
+   "tests": [
+    "src/shared/cardFind.test.ts"
+   ],
+   "all": [
+    "docs/keyboard.md",
+    "release-notes/changes/card-find-greek-final-sigma.json",
+    "src/shared/cardFind.test.ts",
+    "src/shared/cardFind.ts"
+   ]
+  },
+  {
+   "hash": "39b063cce20e1e978fde9df97b434667cd9e7c77",
+   "date": "2026-12-06T14:16:47-08:00",
+   "subject": "fix(freeze): read a stall's call path before rewriting the record and mark late reads by stamp",
+   "src": [
+    "src/core/freeze/watchdog.ts"
+   ],
+   "tests": [
+    "src/core/freeze/freezeRecorder.integration.test.ts"
+   ],
+   "all": [
+    "docs/freeze-recorder.md",
+    "release-notes/changes/freeze-call-path-read-first.json",
+    "src/core/freeze/freezeRecorder.integration.test.ts",
+    "src/core/freeze/watchdog.ts"
+   ]
+  },
+  {
+   "hash": "3cb1b452033d0ff32a49d47265e8be012ccc4038",
+   "date": "2026-11-30T14:02:41-08:00",
+   "subject": "fix(crew): keep a card choice that reaches a task while its conversation opens",
+   "src": [
+    "src/core/orchestrator/crewSteer.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewSteer.test.ts"
+   ],
+   "all": [
+    "docs/inbox.md",
+    "release-notes/changes/card-choice-reaches-starting-task.json",
+    "src/core/orchestrator/crewSteer.test.ts",
+    "src/core/orchestrator/crewSteer.ts"
+   ]
+  },
+  {
+   "hash": "438bbf76b421ec71205c32a1071a8eebb4783668",
+   "date": "2026-11-25T17:32:18-08:00",
+   "subject": "fix(connection): weigh a phone's re-read by the light board it reads",
+   "src": [
+    "src/core/connection/connection.ts"
+   ],
+   "tests": [
+    "src/core/connection/catchUpLog.test.ts",
+    "src/core/connection/connection.weighing.test.ts"
+   ],
+   "all": [
+    "docs/connection.md",
+    "release-notes/changes/phone-catch-up-weight.json",
+    "src/core/connection/catchUpLog.test.ts",
+    "src/core/connection/connection.ts",
+    "src/core/connection/connection.weighing.test.ts"
+   ]
+  },
+  {
+   "hash": "43c7e0f34c7cdfcfb6968fc4a0e1205223254b5c",
+   "date": "2026-12-04T20:11:28Z",
+   "subject": "fix(secrets): give overlapping hidden keeps under one label their own references",
+   "src": [
+    "src/core/secrets/appServices.ts"
+   ],
+   "tests": [
+    "src/core/secrets/appServices.test.ts"
+   ],
+   "all": [
+    "docs/secrets.md",
+    "release-notes/changes/hidden-keeps-own-reference.json",
+    "src/core/secrets/appServices.test.ts",
+    "src/core/secrets/appServices.ts"
+   ]
+  },
+  {
+   "hash": "4430f6e1ee87350a9d164f0662b2f8406aa5dcfd",
+   "date": "2026-12-05T10:41:54-08:00",
+   "subject": "fix(load): shorten the heavy-run line passing window to 5 minutes",
+   "src": [
+    "src/core/placed/loadLine.ts"
+   ],
+   "tests": [
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts"
+   ],
+   "all": [
+    "docs/heavy-runs.md",
+    "release-notes/changes/heavy-run-passing-five-minutes.json",
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLine.ts"
+   ]
+  },
+  {
+   "hash": "4448ef2a8f31c2fa258a09184d91e02f0f688650",
+   "date": "2026-12-05T15:49:22-08:00",
+   "subject": "fix(sessions): read the commit name before holding the personal copy",
+   "src": [
+    "src/core/helper/sessionHost.ts"
+   ],
+   "tests": [
+    "src/core/helper/sessionHostPersonal.test.ts"
+   ],
+   "all": [
+    "src/core/helper/sessionHost.ts",
+    "src/core/helper/sessionHostPersonal.test.ts"
+   ]
+  },
+  {
+   "hash": "4558b500ec1f4346772b640119fff43ed6218e80",
+   "date": "2026-12-08T11:10:21+01:00",
+   "subject": "fix(gitlab): keep wrong-request answers unconfirmed",
+   "src": [
+    "src/core/forge/providers/gitlab/gitlabForge.ts"
+   ],
+   "tests": [
+    "src/core/forge/providers/gitlab/batches.test.ts"
+   ],
+   "all": [
+    "src/core/forge/providers/gitlab/batches.test.ts",
+    "src/core/forge/providers/gitlab/gitlabForge.ts"
+   ]
+  },
+  {
+   "hash": "4bd5128874f013bc78aaeb918c70496fe921b8ca",
+   "date": "2026-12-11T01:48:55-08:00",
+   "subject": "fix(policy): read a Disabled Windows policy address as no address",
+   "src": [
+    "src/core/policy/readPolicy.ts"
+   ],
+   "tests": [
+    "src/core/policy/policyAddressConfig.bounded.test.ts",
+    "src/core/policy/policyAddressConfig.test.ts",
+    "src/core/policy/readPolicy.registry.integration.test.ts"
+   ],
+   "all": [
+    "docs-site/public/policy/en-US/Infinitary.adml",
+    "docs-site/src/content/docs/ar/manage-in-your-organization.md",
+    "docs-site/src/content/docs/de/manage-in-your-organization.md",
+    "docs-site/src/content/docs/es/manage-in-your-organization.md",
+    "docs-site/src/content/docs/fr/manage-in-your-organization.md",
+    "docs-site/src/content/docs/ja/manage-in-your-organization.md",
+    "docs-site/src/content/docs/ko/manage-in-your-organization.md",
+    "docs-site/src/content/docs/manage-in-your-organization.md",
+    "docs-site/src/content/docs/pt-br/manage-in-your-organization.md",
+    "docs-site/src/content/docs/ru/manage-in-your-organization.md",
+    "docs-site/src/content/docs/vi/manage-in-your-organization.md",
+    "docs-site/src/content/docs/zh-hans/manage-in-your-organization.md",
+    "docs-site/src/content/docs/zh-hant/manage-in-your-organization.md",
+    "docs/managed-policy.md",
+    "release-notes/changes/policy-address-disabled-on-windows.json",
+    "src/core/policy/policyAddressConfig.bounded.test.ts",
+    "src/core/policy/policyAddressConfig.test.ts",
+    "src/core/policy/readPolicy.registry.integration.test.ts",
+    "src/core/policy/readPolicy.ts"
+   ]
+  },
+  {
+   "hash": "4cc0f7a455fcf0bbcc5c64cb2c4e87d61a37bb0e",
+   "date": "2026-11-29T18:13:12-08:00",
+   "subject": "fix(forge): finish GitHub reads of answers too large to keep",
+   "src": [
+    "src/core/forge/providers/github/conditionalGets.ts"
+   ],
+   "tests": [
+    "src/core/forge/providers/github/conditionalGets.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/failed-check-reading-finishes.json",
+    "src/core/forge/providers/github/conditionalGets.test.ts",
+    "src/core/forge/providers/github/conditionalGets.ts",
+    "tests/fixtures/forge/default-branch-workflow-run.json"
+   ]
+  },
+  {
+   "hash": "4d3824347c099f58b33488e655a1324550885175",
+   "date": "2026-11-26T19:48:58-08:00",
+   "subject": "fix(claude): find Claude Code installed with npm install -g on Windows",
+   "src": [
+    "src/core/claude/claudeCli.ts"
+   ],
+   "tests": [
+    "src/core/claude/claudeCli.test.ts"
+   ],
+   "all": [
+    "docs/claude-client.md",
+    "release-notes/changes/claude-code-npm-windows.json",
+    "src/core/claude/claudeCli.test.ts",
+    "src/core/claude/claudeCli.ts"
+   ]
+  },
+  {
+   "hash": "4fe5d8ece46187d9dba01108c47e9c601e940eca",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(automation): leave the notes section out of unsafe data readers' briefs",
+   "src": [
+    "src/core/orchestrator/ruleNotes.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ruleNotes.test.ts"
+   ],
+   "all": [
+    "docs/automation.md",
+    "release-notes/changes/no-notes-for-unsafe-readers.json",
+    "src/core/orchestrator/ruleNotes.test.ts",
+    "src/core/orchestrator/ruleNotes.ts"
+   ]
+  },
+  {
+   "hash": "5101d67182958775266f530f6c953f675e57840c",
+   "date": "2026-12-05T10:41:54-08:00",
+   "subject": "fix(antigravity): stop the allowance read from updating the installed agy",
+   "src": [
+    "src/core/antigravity/antigravityUsage.ts"
+   ],
+   "tests": [
+    "src/core/antigravity/antigravityAccount.integration.test.ts"
+   ],
+   "all": [
+    "docs/antigravity-client.md",
+    "release-notes/changes/antigravity-allowance-leaves-agy-version.json",
+    "src/core/antigravity/antigravityAccount.integration.test.ts",
+    "src/core/antigravity/antigravityUsage.ts",
+    "tests/helpers/agyCommandStandIn.ts"
+   ]
+  },
+  {
+   "hash": "57a0846bfcfbee20422ac5b6896059de66bc6e76",
+   "date": "2026-12-02T15:06:43-08:00",
+   "subject": "fix(connection): catch up a push lost on the way to a window",
+   "src": [
+    "src/core/devices/homeLink.ts"
+   ],
+   "tests": [
+    "src/core/devices/homeLink.test.ts"
+   ],
+   "all": [
+    "docs/connection.md",
+    "docs/view.md",
+    "release-notes/changes/window-catches-up-lost-push.json",
+    "src/core/devices/homeLink.test.ts",
+    "src/core/devices/homeLink.ts"
+   ]
+  },
+  {
+   "hash": "57ad8fd2ebfc9416eac341ce89218fa4c6fb4802",
+   "date": "2026-11-30T10:08:01-06:00",
+   "subject": "fix(merge): a repository-delete rule no longer blocks a merge past the branch rules",
+   "src": [
+    "src/shared/mergeReview.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/mergeReviews.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/merge-skip-ignores-repository-delete.json",
+    "src/core/orchestrator/mergeReviews.test.ts",
+    "src/shared/mergeReview.ts"
+   ]
+  },
+  {
+   "hash": "5c1f0784fc9f286614a21da74b25a13c90742d99",
+   "date": "2026-12-09T11:25:54-08:00",
+   "subject": "fix(axi): accept --<flag>-json for every list a command's help names",
+   "src": [
+    "src/core/axi/appToolCommands.ts"
+   ],
+   "tests": [
+    "src/core/axi/appToolHelp.test.ts"
+   ],
+   "all": [
+    "docs/axi-commands.md",
+    "release-notes/changes/object-list-json-flag.json",
+    "src/core/axi/appToolCommands.ts",
+    "src/core/axi/appToolHelp.test.ts"
+   ]
+  },
+  {
+   "hash": "6612414670553ca84ffa7ca604149b708639ff06",
+   "date": "2026-11-23T12:01:24-08:00",
+   "subject": "fix(first-launch): stop an environment-only provider key from hiding the sign-in screen",
+   "src": [
+    "src/core/pi/piAuth.ts"
+   ],
+   "tests": [
+    "src/core/core.boot.test.ts"
+   ],
+   "all": [
+    "docs/first-launch.md",
+    "release-notes/changes/env-key-hides-sign-in.json",
+    "src/core/core.boot.test.ts",
+    "src/core/pi/piAuth.ts"
+   ]
+  },
+  {
+   "hash": "664f649f7091e822e6059c1ffd4754440b770c6d",
+   "date": "2026-11-24T18:09:54-08:00",
+   "subject": "fix(cards): keep a put-aside reworked merge card away while its checks run",
+   "src": [
+    "src/core/orchestrator/cardService.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewmateCards.reworkHold.test.ts"
+   ],
+   "all": [
+    "docs/card-threads.md",
+    "release-notes/changes/reworked-merge-card-stays-aside.json",
+    "src/core/orchestrator/cardService.ts",
+    "src/core/orchestrator/crewmateCards.reworkHold.test.ts"
+   ]
+  },
+  {
+   "hash": "6661f048a30a34f11f966820891d850a2ccfeb68",
+   "date": "2026-12-09T16:12:24-08:00",
+   "subject": "fix(crew): keep an approved builder open while its own background job runs",
+   "src": [
+    "src/core/orchestrator/restingBuilder.ts"
+   ],
+   "tests": [
+    "src/core/core.wiring.test.ts",
+    "src/core/orchestrator/idleLadder.mergeLine.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "docs/report-sort.md",
+    "release-notes/changes/crew-counts-wiring-test-boot-settle.json",
+    "release-notes/changes/resting-builder-waits-for-own-job.json",
+    "src/core/core.wiring.test.ts",
+    "src/core/orchestrator/idleLadder.mergeLine.test.ts",
+    "src/core/orchestrator/restingBuilder.ts",
+    "tests/helpers/crewHarnessGit.ts"
+   ]
+  },
+  {
+   "hash": "67cab3bf07b7478eaccc6ace40540b01c24a6c11",
+   "date": "2026-11-30T10:26:13-06:00",
+   "subject": "fix(merge): treat every repository-only rule type as not holding a merge",
+   "src": [
+    "src/shared/mergeReview.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/mergeReviews.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/merge-skip-ignores-repository-delete.json",
+    "src/core/orchestrator/mergeReviews.test.ts",
+    "src/shared/mergeReview.ts"
+   ]
+  },
+  {
+   "hash": "699dd1bee36420e4dfb22e696b12e0ff9d0b271b",
+   "date": "2026-12-04T17:16:58-08:00",
+   "subject": "fix(cards): judge a Windows drive-letter picture path as a path, never a URL",
+   "src": [
+    "src/core/pi/cardImages.ts"
+   ],
+   "tests": [
+    "src/core/pi/cardImages.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "release-notes/changes/windows-card-picture-paths.json",
+    "src/core/pi/cardImages.test.ts",
+    "src/core/pi/cardImages.ts"
+   ]
+  },
+  {
+   "hash": "75ab0d1150bfa736aae92ea629ab93c5246bedcb",
+   "date": "2026-12-04T01:56:09-08:00",
+   "subject": "fix(quota): retry a held Claude sign-in's renewal every 30 minutes",
+   "src": [
+    "src/core/quota/fetchQuota.ts"
+   ],
+   "tests": [
+    "src/core/quota/claudeHold.property.test.ts",
+    "src/core/quota/claudeHold.test.ts",
+    "src/core/quota/renewalScheduling.test.ts"
+   ],
+   "all": [
+    "docs-site/src/content/docs/ar/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/de/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/es/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/fr/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/ja/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/ko/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/pt-br/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/zh-hans/subscriptions-and-quota.md",
+    "docs-site/src/content/docs/zh-hant/subscriptions-and-quota.md",
+    "docs/architecture.md",
+    "docs/helper.md",
+    "docs/quota.md",
+    "release-notes/changes/held-claude-renewal-timer.json",
+    "src/core/quota/claudeHold.property.test.ts",
+    "src/core/quota/claudeHold.test.ts",
+    "src/core/quota/fetchQuota.ts",
+    "src/core/quota/renewalScheduling.test.ts"
+   ]
+  },
+  {
+   "hash": "7851cc443f3db48a0b37b5e490050a05bba2a2e1",
+   "date": "2026-12-05T13:08:14-08:00",
+   "subject": "fix(load): stop counting an admission its wrapper never collected",
+   "src": [
+    "src/core/placed/loadLine.ts"
+   ],
+   "tests": [
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/uncollectedAdmissions.test.ts"
+   ],
+   "all": [
+    "docs/heavy-runs.md",
+    "release-notes/changes/uncollected-load-admission.json",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLine.ts",
+    "src/core/placed/uncollectedAdmissions.test.ts"
+   ]
+  },
+  {
+   "hash": "7a4e7038dfe4a2b8586a62339f8a4b93938c9151",
+   "date": "2026-12-05T16:26:51-08:00",
+   "subject": "fix(batches): refuse batch declaration sent beside other check_change calls",
+   "src": [
+    "src/core/orchestrator/checkChangeTool.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatchChange.held.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/refuse-batch-beside-other-calls.json",
+    "src/core/orchestrator/checkChangeTool.ts",
+    "src/core/orchestrator/ownBatchChange.held.test.ts"
+   ]
+  },
+  {
+   "hash": "7d2b3e578216b0106b5bb24a2474e5d5d0adad99",
+   "date": "2026-11-24T13:13:31-08:00",
+   "subject": "fix(placed): read what this Mac holds of a branch only once its bring has landed",
+   "src": [
+    "src/core/placed/placedCopies.ts"
+   ],
+   "tests": [
+    "src/core/placed/placedWorkingCopies.test.ts"
+   ],
+   "all": [
+    "docs/helper.md",
+    "release-notes/changes/home-copy-read-waits-for-landing.json",
+    "src/core/placed/placedCopies.ts",
+    "src/core/placed/placedWorkingCopies.test.ts"
+   ]
+  },
+  {
+   "hash": "8750538af6c088ab786ebcdc88e1b0dc12dc8a3b",
+   "date": "2026-12-10T12:57:54-08:00",
+   "subject": "fix(custom-api): accept a tool call id that carries a LiteLLM thought signature",
+   "src": [
+    "src/core/pi/customApiProtocol.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiRequestFields.test.ts"
+   ],
+   "all": [
+    "docs/custom-api.md",
+    "release-notes/changes/connection-file-request-fields.json",
+    "src/core/pi/customApiProtocol.ts",
+    "src/core/pi/customApiRequestFields.test.ts"
+   ]
+  },
+  {
+   "hash": "87758dc6bfb842d0316e0084dcb2d95dae50d412",
+   "date": "2026-12-11T14:18:20-08:00",
+   "subject": "fix(devices): read a joined computer's SSH key with Windows' own ssh",
+   "src": [
+    "src/core/devices/hostKey.ts"
+   ],
+   "tests": [
+    "src/core/devices/hostKey.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "docs/windows.md",
+    "release-notes/changes/windows-join-reads-key-over-network.json",
+    "src/core/devices/hostKey.test.ts",
+    "src/core/devices/hostKey.ts",
+    "tests/windows/installed-windows.spec.ts",
+    "tests/windows/loopbackSshd.ts",
+    "tests/windows/slowDoor.cs",
+    "tests/windows/slowDoor.ps1"
+   ]
+  },
+  {
+   "hash": "8c238ce1c6951b188cd6de81861e9ec7849ca0be",
+   "date": "2026-12-03T03:03:27+05:30",
+   "subject": "fix(projects): protect a GitLab project named by number",
+   "src": [
+    "src/core/orchestrator/protectedBranches.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/protectedBranches.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/working-branch.json",
+    "release-notes/pictures/working-branch-dark.png",
+    "release-notes/pictures/working-branch-dark.webp",
+    "release-notes/pictures/working-branch-light.png",
+    "release-notes/pictures/working-branch-light.webp",
+    "src/core/orchestrator/protectedBranches.test.ts",
+    "src/core/orchestrator/protectedBranches.ts"
+   ]
+  },
+  {
+   "hash": "92bde9443c02c62da119e8e0e1641b26322f6d27",
+   "date": "2026-12-13T18:44:11-08:00",
+   "subject": "fix(delivery): measure a change's commits from its open pull request's base",
+   "src": [
+    "src/core/orchestrator/changePublication.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/workingBranchRange.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "docs/test-cohorts.md",
+    "release-notes/changes/open-request-base-range.json",
+    "src/core/orchestrator/changePublication.ts",
+    "src/core/orchestrator/workingBranchRange.test.ts"
+   ]
+  },
+  {
+   "hash": "95fe07430ec50b29401acedfa9b90e4c6f24188b",
+   "date": "2026-12-09T21:08:45-08:00",
+   "subject": "fix(devices): say Starting after the copy's last count when a Mac updates",
+   "src": [
+    "src/core/devices/remoteLogin.ts"
+   ],
+   "tests": [
+    "src/core/devices/remoteLoginUpdate.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "docs/test-cohorts.md",
+    "release-notes/changes/update-starting-after-last-count.json",
+    "src/core/devices/remoteLogin.ts",
+    "src/core/devices/remoteLoginUpdate.test.ts"
+   ]
+  },
+  {
+   "hash": "9d290bfcdb714c263661515de2d2f9a2af44633f",
+   "date": "2026-12-12T07:06:40-08:00",
+   "subject": "fix(forge): let a later passing run set aside a cancelled check whose job never started",
+   "src": [
+    "src/core/forge/providers/github/checkReads.ts"
+   ],
+   "tests": [
+    "src/core/forge/providers/github/checkReads.bounded.test.ts",
+    "src/core/forge/providers/github/checkReads.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/cancelled-duplicate-check-stops-holding.json",
+    "src/core/forge/providers/github/checkReads.bounded.test.ts",
+    "src/core/forge/providers/github/checkReads.test.ts",
+    "src/core/forge/providers/github/checkReads.ts"
+   ]
+  },
+  {
+   "hash": "9f8ca2a8b869f8f7ef3e24a05ef2d6508c82a9c0",
+   "date": "2026-12-14T10:37:47-08:00",
+   "subject": "fix(forge): leave a closed, unmerged pull request's checks out of its branch's reading",
+   "src": [
+    "src/core/forge/providers/github/checkReads.ts"
+   ],
+   "tests": [
+    "src/core/forge/providers/github/checkReads.closedRequests.bounded.test.ts",
+    "src/core/forge/providers/github/checkReads.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/closed-pull-request-checks-leave-branch.json",
+    "src/core/forge/providers/github/checkReads.closedRequests.bounded.test.ts",
+    "src/core/forge/providers/github/checkReads.test.ts",
+    "src/core/forge/providers/github/checkReads.ts"
+   ]
+  },
+  {
+   "hash": "9f9de6725cd4f045aaf2a75008e19dcbf3071963",
+   "date": "2026-12-05T16:26:51-08:00",
+   "subject": "fix(browser): refuse never-reach addresses on every outbound path",
+   "src": [
+    "src/core/browser/addresses.ts"
+   ],
+   "tests": [
+    "src/core/browser/addresses.test.ts",
+    "src/core/browser/connectionGuard.test.ts",
+    "src/core/browser/destinations.test.ts",
+    "src/core/web/publicPage.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/refuse-never-reach-addresses.json",
+    "src/core/browser/addresses.test.ts",
+    "src/core/browser/addresses.ts",
+    "src/core/browser/connectionGuard.test.ts",
+    "src/core/browser/destinations.test.ts",
+    "src/core/web/publicPage.test.ts"
+   ]
+  },
+  {
+   "hash": "a01dac31acfb3b7c344e87b5211fe204026e7042",
+   "date": "2026-12-06T16:06:24-08:00",
+   "subject": "fix(projects): refuse saving a working branch missing where the project lives",
+   "src": [
+    "src/core/workspace/repoRegistry.ts"
+   ],
+   "tests": [
+    "src/core/workspace/workingBranchSetting.test.ts"
+   ],
+   "all": [
+    "src/core/workspace/repoRegistry.ts",
+    "src/core/workspace/workingBranchSetting.test.ts"
+   ]
+  },
+  {
+   "hash": "a06bd10613be2778390eb10f4aa149161513a8cc",
+   "date": "2026-12-01T21:05:21+08:00",
+   "subject": "fix(tasks): test the stale client start with a host job running and state one limited promise in the docs",
+   "src": [
+    "src/shared/taskWaits.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/workPosture.test.ts"
+   ],
+   "all": [
+    "docs/task-board.md",
+    "docs/task-record.md",
+    "release-notes/changes/background-work-running-since.json",
+    "src/core/orchestrator/workPosture.test.ts",
+    "src/shared/taskWaits.ts"
+   ]
+  },
+  {
+   "hash": "a48e116a5dfad47d109af418840b3a640784fda8",
+   "date": "2026-12-02T16:49:36-08:00",
+   "subject": "fix(cards): find a phrase in a card when its source has a run of spaces",
+   "src": [
+    "src/shared/cardFind.ts"
+   ],
+   "tests": [
+    "src/shared/cardFind.test.ts"
+   ],
+   "all": [
+    "docs/keyboard.md",
+    "release-notes/changes/card-find-runs-of-spaces.json",
+    "src/shared/cardFind.test.ts",
+    "src/shared/cardFind.ts"
+   ]
+  },
+  {
+   "hash": "a757c92cacfd282be2e294b572fe9a47d3502309",
+   "date": "2026-12-04T21:03:58-08:00",
+   "subject": "fix(home-move): send each record file from its own copy so its size and hash agree",
+   "src": [
+    "src/core/homeMove/outgoing.ts"
+   ],
+   "tests": [
+    "src/core/homeMove/homeMove.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "release-notes/changes/move-carries-growing-file.json",
+    "src/core/homeMove/homeMove.test.ts",
+    "src/core/homeMove/outgoing.ts"
+   ]
+  },
+  {
+   "hash": "af4f447b9290ef6c3f616aa8cfccdb123806baa9",
+   "date": "2026-12-10T14:49:09-08:00",
+   "subject": "fix(custom-api): accept a thought-signed tool call id as long as the gateway makes it",
+   "src": [
+    "src/core/pi/customApiProtocol.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiRequestFields.test.ts"
+   ],
+   "all": [
+    "docs/custom-api.md",
+    "src/core/pi/customApiProtocol.ts",
+    "src/core/pi/customApiRequestFields.test.ts"
+   ]
+  },
+  {
+   "hash": "b1a84531b6778e9f22a9ecdcedadf9be69898c53",
+   "date": "2026-12-10T13:12:35-08:00",
+   "subject": "fix(audit): keep a signed shell call id inside the audit schema's cap",
+   "src": [
+    "src/core/usageReport/orgTelemetry.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiRequestFields.test.ts",
+    "src/core/usageReport/auditCallId.test.ts"
+   ],
+   "all": [
+    "docs/audit-stream.md",
+    "src/core/pi/customApiRequestFields.test.ts",
+    "src/core/usageReport/auditCallId.test.ts",
+    "src/core/usageReport/orgTelemetry.ts"
+   ]
+  },
+  {
+   "hash": "b28c67135746e26cdc4ead8725b5c799c7e0f108",
+   "date": "2026-12-13T14:44:52-08:00",
+   "subject": "fix(pi): end each earlier retry attempt when Pi starts the next",
+   "src": [
+    "src/core/pi/piEvents.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewWatch.piRetries.test.ts",
+    "src/core/pi/piEvents.retries.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/pi-retry-ends-earlier-attempts.json",
+    "src/core/orchestrator/crewWatch.piRetries.test.ts",
+    "src/core/pi/piEvents.retries.test.ts",
+    "src/core/pi/piEvents.ts"
+   ]
+  },
+  {
+   "hash": "ba3ebc5339b18912ee0f7898b94ecfb3077bbd3f",
+   "date": "2026-12-13T14:44:52-08:00",
+   "subject": "fix(standby): list the record in turns when a copy starts and when its size is read",
+   "src": [
+    "src/core/standby/stream.ts"
+   ],
+   "tests": [
+    "src/core/standby/standby.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "docs/freeze-recorder.md",
+    "release-notes/changes/copy-lists-record-in-turns.json",
+    "src/core/standby/standby.test.ts",
+    "src/core/standby/stream.ts"
+   ]
+  },
+  {
+   "hash": "beb4d983329874c178c716271e72859bd2da3257",
+   "date": "2026-12-12T07:06:40-08:00",
+   "subject": "fix(crew): an unsafe data reader reads a picture in its project as an image",
+   "src": [
+    "src/core/pi/fencedTools.ts"
+   ],
+   "tests": [
+    "src/core/pi/fencedTools.test.ts"
+   ],
+   "all": [
+    "docs/agents-reach.md",
+    "release-notes/changes/unsafe-data-reader-reads-pictures.json",
+    "src/core/pi/fencedTools.test.ts",
+    "src/core/pi/fencedTools.ts",
+    "tests/fixtures/viewable/moving-box.png"
+   ]
+  },
+  {
+   "hash": "c6e38ec7d4a11bf8f55bd2d32c05d96683544349",
+   "date": "2026-12-01T17:05:39-08:00",
+   "subject": "fix(antigravity): offer the Gemini model Antigravity serves on a new account",
+   "src": [
+    "src/core/antigravity/antigravityModels.ts"
+   ],
+   "tests": [
+    "src/core/antigravity/antigravityHome.integration.test.ts"
+   ],
+   "all": [
+    "docs/antigravity-client.md",
+    "docs/model-lists.md",
+    "release-notes/changes/antigravity-offered-model.json",
+    "release-notes/pictures/antigravity-offered-model-dark.webp",
+    "release-notes/pictures/antigravity-offered-model-light.webp",
+    "src/core/antigravity/antigravityHome.integration.test.ts",
+    "src/core/antigravity/antigravityModels.ts",
+    "tests/fixtures/antigravity/session-new.json"
+   ]
+  },
+  {
+   "hash": "ca8c765a7c8c7531293bf1c6ff634ffd6a623316",
+   "date": "2026-12-12T15:38:43-08:00",
+   "subject": "fix(tasks): keep as many closed records as live ones so the idle pass stops rebuilding its waits",
+   "src": [
+    "src/core/storage/keptTaskRecords.ts"
+   ],
+   "tests": [
+    "src/core/tasks/keptTaskRecords.test.ts"
+   ],
+   "all": [
+    "docs/task-record.md",
+    "release-notes/changes/idle-pass-keeps-closed-waits.json",
+    "src/core/storage/keptTaskRecords.ts",
+    "src/core/tasks/keptTaskRecords.test.ts"
+   ]
+  },
+  {
+   "hash": "d03c0a9772f9d00fd4988dec6975c04a93da7f5b",
+   "date": "2026-12-02T16:49:36-08:00",
+   "subject": "fix(projects): answer a folder inside an added checkout as that project",
+   "src": [
+    "src/core/workspace/repoRegistry.ts"
+   ],
+   "tests": [
+    "src/core/workspace/repoRegistry.test.ts"
+   ],
+   "all": [
+    "docs/fleet.md",
+    "release-notes/changes/subfolder-answers-its-project.json",
+    "src/core/workspace/repoRegistry.test.ts",
+    "src/core/workspace/repoRegistry.ts"
+   ]
+  },
+  {
+   "hash": "d79c209d4e588bbb7ac4e6d7f9777dced3fd1f0b",
+   "date": "2026-11-29T18:13:12-08:00",
+   "subject": "fix(stories): attach a saved story to a pull request opened outside the app",
+   "src": [
+    "src/core/orchestrator/changePresentations.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/changePublication.outsidePull.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/story-on-outside-pull-request.json",
+    "src/core/orchestrator/changePresentations.ts",
+    "src/core/orchestrator/changePublication.outsidePull.test.ts"
+   ]
+  },
+  {
+   "hash": "dbeb35c6f1318698f0d4df6e586e5c811bfd95f7",
+   "date": "2026-12-14T22:26:14-08:00",
+   "subject": "fix(crewmate): answer a progress note with its current item and ask for the next note when it finishes",
+   "src": [
+    "src/core/orchestrator/reportIntake.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/intake.taskGraph.test.ts",
+    "src/core/orchestrator/savedPlan.test.ts"
+   ],
+   "all": [
+    "docs/task-record.md",
+    "release-notes/changes/progress-answer-asks-next-note.json",
+    "src/core/orchestrator/intake.taskGraph.test.ts",
+    "src/core/orchestrator/reportIntake.ts",
+    "src/core/orchestrator/savedPlan.test.ts"
+   ]
+  },
+  {
+   "hash": "ddc26c6cbe021763cd13cf6131d929ba18b86e1c",
+   "date": "2026-11-23T13:39:11-08:00",
+   "subject": "fix(claude): count a Mac Keychain item with no login in it as no login",
+   "src": [
+    "src/core/claude/claudeQuota.ts"
+   ],
+   "tests": [
+    "src/core/claude/claudeLoginAdoption.test.ts",
+    "src/core/claude/claudeQuota.test.ts"
+   ],
+   "all": [
+    "docs/claude-client.md",
+    "docs/quota.md",
+    "release-notes/changes/mac-claude-keychain-leftover.json",
+    "src/core/claude/claudeLoginAdoption.test.ts",
+    "src/core/claude/claudeQuota.test.ts",
+    "src/core/claude/claudeQuota.ts"
+   ]
+  },
+  {
+   "hash": "f5a456e9b2313f41dd6e3028571d8923817a0655",
+   "date": "2026-12-08T11:10:20+01:00",
+   "subject": "fix(gitlab): validate merge request identity at its read owner",
+   "src": [
+    "src/core/forge/providers/gitlab/gitlabForge.ts"
+   ],
+   "tests": [
+    "src/core/batches/batches.deliveredVersion.test.ts"
+   ],
+   "all": [
+    "src/core/batches/batches.deliveredVersion.test.ts",
+    "src/core/forge/providers/gitlab/gitlabForge.ts"
+   ]
+  },
+  {
+   "hash": "f756ad9e80de18cd4c51f7b53b28faedfadd0281",
+   "date": "2026-11-29T18:13:12-08:00",
+   "subject": "fix(load): count a running run's outside memory once against its declaration",
+   "src": [
+    "src/core/placed/loadLine.ts"
+   ],
+   "tests": [
+    "src/core/placed/loadLine.test.ts"
+   ],
+   "all": [
+    "docs/heavy-runs.md",
+    "release-notes/changes/heavy-run-model-memory-once.json",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLine.ts"
+   ]
+  },
+  {
+   "hash": "fd29f3c5175cb6e28ef50e06d9fccf59a38595df",
+   "date": "2026-12-09T17:50:46-08:00",
+   "subject": "fix(crew): wake a resting approved builder on its own background job's end",
+   "src": [
+    "src/core/orchestrator/restingBuilder.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/restingBuilder.lane.test.ts",
+    "src/core/orchestrator/restingBuilder.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "docs/inbox.md",
+    "docs/report-sort.md",
+    "release-notes/changes/resting-builder-hears-own-job-end.json",
+    "src/core/orchestrator/restingBuilder.lane.test.ts",
+    "src/core/orchestrator/restingBuilder.test.ts",
+    "src/core/orchestrator/restingBuilder.ts"
+   ]
+  },
+  {
+   "hash": "fffeefcefa22b245638ce4e856e5b0b284efb913",
+   "date": "2026-12-11T09:01:31-08:00",
+   "subject": "fix(custom-api): keep a turn that ends blank after its tool results",
+   "src": [
+    "src/core/pi/customApiPi.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiProtocol.test.ts"
+   ],
+   "all": [
+    "docs/custom-api.md",
+    "release-notes/changes/connection-file-request-fields.json",
+    "src/core/pi/customApiPi.ts",
+    "src/core/pi/customApiProtocol.test.ts"
+   ]
+  }
+ ],
+ "ranked_3to4": [
+  {
+   "hash": "02db77c32d001dbd4adc8bc96b760bb853ddc14b",
+   "date": "2026-12-14T06:35:18-08:00",
+   "subject": "fix(helper): ask the user's systemd whether a package computer can keep its own copy",
+   "src": [
+    "src/core/helper/packageCopy.ts",
+    "src/core/helper/run.ts",
+    "src/core/helper/runUpdates.ts",
+    "src/core/helper/update.ts"
+   ],
+   "tests": [
+    "src/core/helper/packageCopy.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "docs/helper.md",
+    "docs/linux-packages.md",
+    "release-notes/changes/ubuntu-worker-gets-no-appimage-it-cannot-start.json",
+    "release-notes/pictures/ubuntu-worker-gets-no-appimage-it-cannot-start-dark.webp",
+    "release-notes/pictures/ubuntu-worker-gets-no-appimage-it-cannot-start-light.webp",
+    "src/core/helper/packageCopy.test.ts",
+    "src/core/helper/packageCopy.ts",
+    "src/core/helper/run.ts",
+    "src/core/helper/runUpdates.ts",
+    "src/core/helper/update.ts"
+   ]
+  },
+  {
+   "hash": "0610b1fb3685cdd572d8d03de57bfebe5e34f23b",
+   "date": "2026-12-09T16:12:24-08:00",
+   "subject": "fix(firstmate): count a thread answer for the steered message it names",
+   "src": [
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTaskTools.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.steeredThreadAnswer.test.ts"
+   ],
+   "all": [
+    "docs/antigravity-client.md",
+    "docs/task-capture.md",
+    "release-notes/changes/thread-answer-counts-for-steered-message.json",
+    "src/core/orchestrator/firstmateAgent.steeredThreadAnswer.test.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTaskTools.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ]
+  },
+  {
+   "hash": "061e0cd6d95ff0abcf03e9ec93099918566030ce",
+   "date": "2026-12-04T17:16:58-08:00",
+   "subject": "fix(cards): show the first mate's answer to a typed message beside a crewmate's card",
+   "src": [
+    "src/core/orchestrator/firstmateTools.ts",
+    "src/core/pi/cardLint.ts",
+    "src/core/prompts/contract-revisions/answer-beside-a-crewmates-card.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts",
+    "src/core/pi/cardLint.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/orchestrator-contract.md",
+    "release-notes/changes/answer-beside-a-crewmates-card.json",
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts",
+    "src/core/orchestrator/firstmateTools.ts",
+    "src/core/pi/cardLint.test.ts",
+    "src/core/pi/cardLint.ts",
+    "src/core/prompts/contract-revisions/answer-beside-a-crewmates-card.md"
+   ]
+  },
+  {
+   "hash": "0ab97c6d8921a5e8e33a58326bb3d2f738db5b08",
+   "date": "2026-12-04T01:37:22Z",
+   "subject": "fix(routing): read only a project's runs for its plan side",
+   "src": [
+    "src/core/routing/projectSide.ts",
+    "src/core/storage/taskRecordTypes.ts",
+    "src/core/storage/taskRecords.ts",
+    "src/core/tasks/taskService.ts"
+   ],
+   "tests": [
+    "src/core/placed/placedAccounts.side.test.ts",
+    "src/core/routing/accountRouter.test.ts",
+    "src/core/routing/projectSide.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/placed-start-plan-side-pause.json",
+    "src/core/placed/placedAccounts.side.test.ts",
+    "src/core/routing/accountRouter.test.ts",
+    "src/core/routing/projectSide.test.ts",
+    "src/core/routing/projectSide.ts",
+    "src/core/storage/taskRecordTypes.ts",
+    "src/core/storage/taskRecords.ts",
+    "src/core/tasks/taskService.ts"
+   ]
+  },
+  {
+   "hash": "0d5e2e1b483ca21ec1abbadaea6d83ea621bcde1",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(batches): hold a batched change on open questions and gates before it goes in line",
+   "src": [
+    "src/core/orchestrator/changeMerge.ts",
+    "src/core/orchestrator/keptApproval.ts",
+    "src/core/orchestrator/settleService.ts",
+    "src/core/storage/taskRecordTypes.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatchChange.test.ts"
+   ],
+   "all": [
+    "docs/delivery-rigor.md",
+    "docs/forge.md",
+    "release-notes/changes/batched-merge-waits-on-open-questions.json",
+    "src/core/orchestrator/changeMerge.ts",
+    "src/core/orchestrator/keptApproval.ts",
+    "src/core/orchestrator/ownBatchChange.test.ts",
+    "src/core/orchestrator/settleService.ts",
+    "src/core/storage/taskRecordTypes.ts"
+   ]
+  },
+  {
+   "hash": "11d36ad524e2f6d81c4bd648ce8c8cf88f30dfba",
+   "date": "2026-11-21T17:57:23-08:00",
+   "subject": "fix(tasks): keep an existing task's origin when a merge links it in the millisecond it was filed",
+   "src": [
+    "src/core/storage/taskEventStore.ts",
+    "src/core/tasks/taskCapture.ts",
+    "src/core/tasks/taskDeliveries.ts",
+    "src/core/tasks/taskGraph.ts"
+   ],
+   "tests": [
+    "src/core/tasks/afterMergeSteps.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/task-graph.md",
+    "release-notes/changes/merge-link-filed-fact.json",
+    "src/core/storage/taskEventStore.ts",
+    "src/core/tasks/afterMergeSteps.test.ts",
+    "src/core/tasks/taskCapture.ts",
+    "src/core/tasks/taskDeliveries.ts",
+    "src/core/tasks/taskGraph.ts"
+   ]
+  },
+  {
+   "hash": "1221d7abb4344c06835708cb6bef040c1c65aa28",
+   "date": "2026-12-12T07:06:40-08:00",
+   "subject": "fix(custom-api): keep prompt_cache_options out of custom API requests",
+   "src": [
+    "src/core/pi/customApiFile.ts",
+    "src/core/pi/customApiPi.ts",
+    "src/shared/customApi.ts"
+   ],
+   "tests": [
+    "src/core/pi/customApiRequestFields.test.ts"
+   ],
+   "all": [
+    "docs/custom-api.md",
+    "release-notes/changes/custom-api-prompt-cache-options.json",
+    "src/core/pi/customApiFile.ts",
+    "src/core/pi/customApiPi.ts",
+    "src/core/pi/customApiRequestFields.test.ts",
+    "src/shared/customApi.ts"
+   ]
+  },
+  {
+   "hash": "1440d25b10e00dbb029a2582ebd9a07a3905c380",
+   "date": "2026-11-22T17:25:05-08:00",
+   "subject": "fix(batches): count the captain's recorded merge words as approval of a batched change",
+   "src": [
+    "src/core/orchestrator/changeMerge.ts",
+    "src/core/orchestrator/keptApproval.ts",
+    "src/core/orchestrator/settleHost.ts",
+    "src/core/orchestrator/settleService.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatchChange.test.ts"
+   ],
+   "all": [
+    "docs/delivery-rigor.md",
+    "docs/forge.md",
+    "release-notes/changes/merge-words-approve-batch.json",
+    "src/core/orchestrator/changeMerge.ts",
+    "src/core/orchestrator/keptApproval.ts",
+    "src/core/orchestrator/ownBatchChange.test.ts",
+    "src/core/orchestrator/settleHost.ts",
+    "src/core/orchestrator/settleService.ts"
+   ]
+  },
+  {
+   "hash": "150e471219d285322350b3d4b781c7f3cda963cf",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(conversation): take down the missed-message notice of a message taken back",
+   "src": [
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/takeBack.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.takeBack.test.ts"
+   ],
+   "all": [
+    "docs/task-capture.md",
+    "release-notes/changes/taken-back-notice-comes-down.json",
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.takeBack.test.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/takeBack.ts"
+   ]
+  },
+  {
+   "hash": "265bff0413debe24474c42e29b44e3d1ad225e70",
+   "date": "2026-12-08T08:59:12-08:00",
+   "subject": "fix(cards): answer a reply under a card that ended moments later",
+   "src": [
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/orchestrator/cardThreads.ts",
+    "src/core/prompts/contract-revisions/answer-under-ended-card.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewSupervisor.ended.test.ts",
+    "src/core/orchestrator/sharedCards.test.ts",
+    "src/core/orchestrator/wakes.words.crewmate.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/card-threads.md",
+    "release-notes/changes/answer-under-ended-card.json",
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/orchestrator/cardThreads.ts",
+    "src/core/orchestrator/crewSupervisor.ended.test.ts",
+    "src/core/orchestrator/sharedCards.test.ts",
+    "src/core/orchestrator/wakes.words.crewmate.test.ts",
+    "src/core/prompts/contract-revisions/answer-under-ended-card.md"
+   ]
+  },
+  {
+   "hash": "2922425adbd32c2ab19167e40e123815d7c9dd79",
+   "date": "2026-12-02T15:06:43-08:00",
+   "subject": "fix(forge): recognize a project reached through an SSH host alias as its forge",
+   "src": [
+    "src/core/services.ts",
+    "src/core/workspace/repoRegistry.ts",
+    "src/core/workspace/sshHostName.ts",
+    "src/shared/forge.ts"
+   ],
+   "tests": [
+    "src/core/workspace/repoRegistry.test.ts",
+    "src/core/workspace/sshHostName.test.ts",
+    "src/shared/forge.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/ssh-host-alias-forge.json",
+    "src/core/services.ts",
+    "src/core/workspace/repoRegistry.test.ts",
+    "src/core/workspace/repoRegistry.ts",
+    "src/core/workspace/sshHostName.test.ts",
+    "src/core/workspace/sshHostName.ts",
+    "src/shared/forge.test.ts",
+    "src/shared/forge.ts"
+   ]
+  },
+  {
+   "hash": "2fec60f238bca2a6fffe97a15b7306e7590236b5",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(tasks): refuse moving a part away from its parent's project",
+   "src": [
+    "src/core/tasks/projectMove.ts",
+    "src/core/tasks/taskFieldEdits.ts",
+    "src/core/tasks/taskService.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.tools.test.ts",
+    "src/core/tasks/taskService.graph.test.ts"
+   ],
+   "all": [
+    "docs/task-graph.md",
+    "release-notes/changes/part-moves-with-its-parent.json",
+    "src/core/orchestrator/firstmateAgent.tools.test.ts",
+    "src/core/tasks/projectMove.ts",
+    "src/core/tasks/taskFieldEdits.ts",
+    "src/core/tasks/taskService.graph.test.ts",
+    "src/core/tasks/taskService.ts"
+   ]
+  },
+  {
+   "hash": "3721a317b11bd9c498afd778d7ca353fb175d970",
+   "date": "2026-12-06T16:06:53-08:00",
+   "subject": "fix(checks): wake a baseline wait on the working branch's own runs",
+   "src": [
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/crewSupervisorOptions.ts",
+    "src/core/orchestrator/crewWatch.ts",
+    "src/core/orchestrator/deliveryWakes.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/wakes.savedRows.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/crewSupervisorOptions.ts",
+    "src/core/orchestrator/crewWatch.ts",
+    "src/core/orchestrator/deliveryWakes.ts",
+    "src/core/orchestrator/wakes.savedRows.test.ts"
+   ]
+  },
+  {
+   "hash": "3cc70b8a0b8107f05c1515a3791b925b1f0b5af4",
+   "date": "2026-12-13T21:36:12-08:00",
+   "subject": "fix(tasks): keep the standing-still card down after Leave it when another card about the task ends",
+   "src": [
+    "src/core/orchestrator/idleWakes.ts",
+    "src/core/orchestrator/nextMove.ts",
+    "src/core/prompts/contract-revisions/crew-stop-keep-waiting.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/nextMove.test.ts",
+    "src/core/orchestrator/wakes.words.firstmate.idle.test.ts"
+   ],
+   "all": [
+    "docs/report-sort.md",
+    "release-notes/changes/standing-still-card-stays-down.json",
+    "src/core/orchestrator/idleWakes.ts",
+    "src/core/orchestrator/nextMove.test.ts",
+    "src/core/orchestrator/nextMove.ts",
+    "src/core/orchestrator/wakes.words.firstmate.idle.test.ts",
+    "src/core/prompts/contract-revisions/crew-stop-keep-waiting.md"
+   ]
+  },
+  {
+   "hash": "416bf888ad8956cffcd513647ad6508e7efac8ad",
+   "date": "2026-11-24T11:44:18-08:00",
+   "subject": "fix(firstmate): start a queued task whose wait ended without waking the first mate",
+   "src": [
+    "src/core/orchestrator/startWakes.ts",
+    "src/core/orchestrator/starts.ts",
+    "src/core/prompts/contract-revisions/queued-start-wakes-no-one.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewWatch.quiet.test.ts",
+    "src/core/placed/placedCutOff.test.ts"
+   ],
+   "all": [
+    "docs/inbox.md",
+    "docs/routing.md",
+    "docs/sequences.md",
+    "release-notes/changes/queued-start-wakes-no-one.json",
+    "src/core/orchestrator/crewWatch.quiet.test.ts",
+    "src/core/orchestrator/startWakes.ts",
+    "src/core/orchestrator/starts.ts",
+    "src/core/placed/placedCutOff.test.ts",
+    "src/core/prompts/contract-revisions/queued-start-wakes-no-one.md"
+   ]
+  },
+  {
+   "hash": "41f94449ffd6482c9d4266b3f0281d8b72fb4746",
+   "date": "2026-11-22T01:32:56-08:00",
+   "subject": "fix(programs): read two counts in the parts pump instead of every part's record",
+   "src": [
+    "src/core/program/programRunner.ts",
+    "src/core/storage/taskRecords.ts",
+    "src/core/tasks/taskGraph.ts"
+   ],
+   "tests": [
+    "src/core/program/programRunner.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/program-pump-two-counts.json",
+    "src/core/program/programRunner.test.ts",
+    "src/core/program/programRunner.ts",
+    "src/core/storage/taskRecords.ts",
+    "src/core/tasks/taskGraph.ts"
+   ]
+  },
+  {
+   "hash": "439fc467b5d56504b5d606cd73fca4f75871a4ac",
+   "date": "2026-12-09T23:10:47-08:00",
+   "subject": "fix(pi): end a reply cut for lack of room as the context limit",
+   "src": [
+    "src/core/pi/piEvents.ts",
+    "src/core/pi/requestObserver.ts",
+    "src/core/pi/session.ts"
+   ],
+   "tests": [
+    "src/core/pi/codingSession.roomCut.test.ts",
+    "src/core/pi/roomCutHold.test.ts"
+   ],
+   "all": [
+    "docs/firstmate-runaway-hardening.md",
+    "docs/inbox.md",
+    "release-notes/changes/recover-cut-for-room.json",
+    "src/core/pi/codingSession.roomCut.test.ts",
+    "src/core/pi/piEvents.ts",
+    "src/core/pi/requestObserver.ts",
+    "src/core/pi/roomCutHold.test.ts",
+    "src/core/pi/session.ts",
+    "tests/helpers/codexDialect.ts"
+   ]
+  },
+  {
+   "hash": "45ea103617b50bcfb8b73dcc99ab26b22b30710f",
+   "date": "2026-12-11T11:00:42-08:00",
+   "subject": "fix(orchestrator): stop the long-checks wake counting the batch line's mark as a running check",
+   "src": [
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/restingBuilder.ts",
+    "src/core/prompts/contract-revisions/long-checks-wake-batch-line.md",
+    "src/shared/batches.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/restingBuilder.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/long-checks-wake-batch-line.json",
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/restingBuilder.test.ts",
+    "src/core/orchestrator/restingBuilder.ts",
+    "src/core/prompts/contract-revisions/long-checks-wake-batch-line.md",
+    "src/shared/batches.ts"
+   ]
+  },
+  {
+   "hash": "4d046d13bba60364a974b09888b59a6a4de62611",
+   "date": "2026-12-09T07:55:32-08:00",
+   "subject": "fix(batches): practice a stacked pull request once its stacked branch merged",
+   "src": [
+    "src/core/batches/batches.ts",
+    "src/core/batches/combine.ts",
+    "src/core/batches/practice.ts",
+    "src/core/batches/rebuild.ts"
+   ],
+   "tests": [
+    "src/core/batches/batches.rebuild.test.ts",
+    "src/core/batches/combine.stack.test.ts",
+    "src/core/batches/practice.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/stacked-change-practiced-once-base-merged.json",
+    "src/core/batches/batches.rebuild.test.ts",
+    "src/core/batches/batches.ts",
+    "src/core/batches/combine.stack.test.ts",
+    "src/core/batches/combine.ts",
+    "src/core/batches/practice.test.ts",
+    "src/core/batches/practice.ts",
+    "src/core/batches/rebuild.ts"
+   ]
+  },
+  {
+   "hash": "532d8f377a549ea27ddb486c14dbd25bb42cfab9",
+   "date": "2026-11-22T21:48:26-08:00",
+   "subject": "fix(tasks): keep a saved answer closed after Done",
+   "src": [
+    "src/core/orchestrator/crewSessions.ts",
+    "src/core/orchestrator/hostOps.ts",
+    "src/core/orchestrator/startSettle.ts",
+    "src/core/orchestrator/starts.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/starts.queued.test.ts"
+   ],
+   "all": [
+    "docs/task-graph.md",
+    "release-notes/changes/answer-note-stays-done.json",
+    "src/core/orchestrator/crewSessions.ts",
+    "src/core/orchestrator/hostOps.ts",
+    "src/core/orchestrator/startSettle.ts",
+    "src/core/orchestrator/starts.queued.test.ts",
+    "src/core/orchestrator/starts.ts"
+   ]
+  },
+  {
+   "hash": "5642bd44674e3115377731c139d6beb5d5e37abd",
+   "date": "2026-12-05T13:08:14-08:00",
+   "subject": "fix(antigravity): find Antigravity on Windows without a restart and hide its console window",
+   "src": [
+    "src/core/antigravity/acpConnection.ts",
+    "src/core/antigravity/agyExecutable.ts",
+    "src/core/antigravity/antigravityAuth.ts",
+    "src/core/antigravity/antigravityUsage.ts"
+   ],
+   "tests": [
+    "src/core/antigravity/agyExecutable.test.ts"
+   ],
+   "all": [
+    "docs/antigravity-client.md",
+    "docs/windows.md",
+    "release-notes/changes/windows-find-and-hide-agy.json",
+    "src/core/antigravity/acpConnection.ts",
+    "src/core/antigravity/agyExecutable.test.ts",
+    "src/core/antigravity/agyExecutable.ts",
+    "src/core/antigravity/antigravityAuth.ts",
+    "src/core/antigravity/antigravityUsage.ts"
+   ]
+  },
+  {
+   "hash": "570e49c06cac4c3b3628ce47e575798cc50fa7d8",
+   "date": "2026-11-27T22:49:15-08:00",
+   "subject": "fix(feedback): name each other computer's real version in a report",
+   "src": [
+    "src/core/feedback/diagnostics.ts",
+    "src/core/feedback/feedbackHost.ts",
+    "src/core/services.ts"
+   ],
+   "tests": [
+    "src/core/devices/computers.test.ts",
+    "src/core/feedback/feedbackCommand.test.ts",
+    "src/core/orchestrator/requestStrips.test.ts"
+   ],
+   "all": [
+    "docs/feedback.md",
+    "release-notes/changes/feedback-other-computers-versions.json",
+    "src/core/devices/computers.test.ts",
+    "src/core/feedback/diagnostics.ts",
+    "src/core/feedback/feedbackCommand.test.ts",
+    "src/core/feedback/feedbackHost.ts",
+    "src/core/orchestrator/requestStrips.test.ts",
+    "src/core/services.ts"
+   ]
+  },
+  {
+   "hash": "60770aac24ee2e9e52d51603d1e588b6a2891aef",
+   "date": "2026-12-07T00:08:50-08:00",
+   "subject": "fix(plans): save the plan approval as each filed part's origin",
+   "src": [
+    "src/core/orchestrator/crewBrief.ts",
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/orchestrator/planStarts.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/cardActions.automatic.test.ts",
+    "src/core/orchestrator/planPartOrigin.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/task-graph.md",
+    "release-notes/changes/plan-part-chose-line.json",
+    "src/core/orchestrator/cardActions.automatic.test.ts",
+    "src/core/orchestrator/crewBrief.ts",
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/orchestrator/planPartOrigin.test.ts",
+    "src/core/orchestrator/planStarts.ts"
+   ]
+  },
+  {
+   "hash": "635044fb30359f84de14ff157e64550dd5d436a1",
+   "date": "2026-12-02T15:06:43-08:00",
+   "subject": "fix(orchestrator): let a reviewed builder's check-back wait for what moves",
+   "src": [
+    "src/core/orchestrator/reportSort.ts",
+    "src/core/orchestrator/reportSorting.ts",
+    "src/core/orchestrator/reportWakes.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/reportSort.test.ts",
+    "src/core/orchestrator/reviews.wakes.test.ts"
+   ],
+   "all": [
+    "docs/report-sort.md",
+    "release-notes/changes/review-reread-check-back.json",
+    "src/core/orchestrator/reportSort.test.ts",
+    "src/core/orchestrator/reportSort.ts",
+    "src/core/orchestrator/reportSorting.ts",
+    "src/core/orchestrator/reportWakes.ts",
+    "src/core/orchestrator/reviews.wakes.test.ts"
+   ]
+  },
+  {
+   "hash": "697a8e18952816d3290382f03b474a4516c8d07a",
+   "date": "2026-12-10T13:21:37-08:00",
+   "subject": "fix(heavy-runs): the line-wait wake names the line's own room",
+   "src": [
+    "src/core/orchestrator/noticeWakes.ts",
+    "src/core/placed/lineWait.ts",
+    "src/core/prompts/contract-revisions/line-wait-names-the-lines-room.md"
+   ],
+   "tests": [
+    "src/core/core.lineWait.test.ts",
+    "src/core/orchestrator/wakes.words.firstmate.notices.test.ts",
+    "src/core/placed/lineWait.test.ts"
+   ],
+   "all": [
+    "docs/heavy-runs.md",
+    "release-notes/changes/line-wait-names-the-lines-room.json",
+    "src/core/core.lineWait.test.ts",
+    "src/core/orchestrator/noticeWakes.ts",
+    "src/core/orchestrator/wakes.words.firstmate.notices.test.ts",
+    "src/core/placed/lineWait.test.ts",
+    "src/core/placed/lineWait.ts",
+    "src/core/prompts/contract-revisions/line-wait-names-the-lines-room.md"
+   ]
+  },
+  {
+   "hash": "69eb37f5c8576dbf5d7b50f0d49d584ed0a6d0db",
+   "date": "2026-12-07T22:57:57-08:00",
+   "subject": "fix(brief): keep a crew-started operation's outcome off the captain's notes",
+   "src": [
+    "src/core/orchestrator/crewBrief.ts",
+    "src/core/orchestrator/crewStartedWords.ts",
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/prompts/contract-revisions/crew-started-operation-quiet.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewStarted.automation.test.ts",
+    "src/core/orchestrator/intentBrief.test.ts",
+    "src/core/orchestrator/settleOwners.discard.test.ts",
+    "src/core/orchestrator/starts.classify.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/delivery-rigor.md",
+    "release-notes/changes/crew-started-operation-quiet.json",
+    "src/core/orchestrator/crewBrief.ts",
+    "src/core/orchestrator/crewStarted.automation.test.ts",
+    "src/core/orchestrator/crewStartedWords.ts",
+    "src/core/orchestrator/intentBrief.test.ts",
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/orchestrator/settleOwners.discard.test.ts",
+    "src/core/orchestrator/starts.classify.test.ts",
+    "src/core/prompts/contract-revisions/crew-started-operation-quiet.md"
+   ]
+  },
+  {
+   "hash": "6ad6e8c467a3b6a0663ecd821b2cd7ed25b33de2",
+   "date": "2026-12-15T10:37:30-08:00",
+   "subject": "fix(workspace): install dependencies through corepack when pnpm is missing",
+   "src": [
+    "src/core/userBin.ts",
+    "src/core/workspace/pnpmCommand.ts",
+    "src/core/workspace/workspaceService.ts"
+   ],
+   "tests": [
+    "src/core/workspace/pnpmCommand.test.ts",
+    "src/core/workspace/workspaceService.test.ts"
+   ],
+   "all": [
+    "docs/task-record.md",
+    "release-notes/changes/install-dependencies-without-pnpm-link.json",
+    "src/core/userBin.ts",
+    "src/core/workspace/pnpmCommand.test.ts",
+    "src/core/workspace/pnpmCommand.ts",
+    "src/core/workspace/workspaceService.test.ts",
+    "src/core/workspace/workspaceService.ts"
+   ]
+  },
+  {
+   "hash": "6b007ac063f81dba72414df0edd18890c5c875a0",
+   "date": "2026-11-28T08:07:45-08:00",
+   "subject": "fix(cards): close a step card on Decline and pass Not now's words to the first mate",
+   "src": [
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/prompts/contract-revisions/required-action-decline.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/cardActions.settle.test.ts"
+   ],
+   "all": [
+    "docs-site/src/content/docs/ar/cards-and-decisions.md",
+    "docs-site/src/content/docs/cards-and-decisions.md",
+    "docs-site/src/content/docs/de/cards-and-decisions.md",
+    "docs-site/src/content/docs/es/cards-and-decisions.md",
+    "docs-site/src/content/docs/fr/cards-and-decisions.md",
+    "docs-site/src/content/docs/ja/cards-and-decisions.md",
+    "docs-site/src/content/docs/ko/cards-and-decisions.md",
+    "docs-site/src/content/docs/pt-br/cards-and-decisions.md",
+    "docs-site/src/content/docs/zh-hans/cards-and-decisions.md",
+    "docs-site/src/content/docs/zh-hant/cards-and-decisions.md",
+    "docs/card-authoring.md",
+    "docs/required-actions.md",
+    "release-notes/changes/decline-closes-step-card.json",
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/orchestrator/cardActions.settle.test.ts",
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/prompts/contract-revisions/required-action-decline.md"
+   ]
+  },
+  {
+   "hash": "707b6f8f3625abf2c7bec4090dcce938df99c01f",
+   "date": "2026-11-30T22:14:44-08:00",
+   "subject": "fix(tasks): seek unfiled plans and plan waits instead of every finished task",
+   "src": [
+    "src/core/storage/queryIndexes.ts",
+    "src/core/storage/taskDeliveryStore.ts",
+    "src/core/storage/taskRecords.ts"
+   ],
+   "tests": [
+    "src/core/storage/planOfferReads.test.ts"
+   ],
+   "all": [
+    "docs/saved-data-compatibility.md",
+    "docs/task-graph.md",
+    "release-notes/changes/finished-tasks-plan-check-pauses.json",
+    "src/core/storage/planOfferReads.test.ts",
+    "src/core/storage/queryIndexes.ts",
+    "src/core/storage/taskDeliveryStore.ts",
+    "src/core/storage/taskRecords.ts"
+   ]
+  },
+  {
+   "hash": "70965753402d608e3de4234a912610425ef978e0",
+   "date": "2026-12-05T16:26:51-08:00",
+   "subject": "fix(devices): keep paired phone class fixed across hellos",
+   "src": [
+    "src/core/connection/connection.ts",
+    "src/core/connection/connectionTypes.ts",
+    "src/core/devices/pairing.ts",
+    "src/core/devices/resetFarewells.ts"
+   ],
+   "tests": [
+    "src/core/connection/connection.reach.test.ts",
+    "src/core/connection/connection.test.ts",
+    "src/core/devices/pairing.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "release-notes/changes/keep-paired-phone-class.json",
+    "src/core/connection/connection.reach.test.ts",
+    "src/core/connection/connection.test.ts",
+    "src/core/connection/connection.ts",
+    "src/core/connection/connectionTypes.ts",
+    "src/core/devices/pairing.test.ts",
+    "src/core/devices/pairing.ts",
+    "src/core/devices/resetFarewells.ts"
+   ]
+  },
+  {
+   "hash": "71068802b54feef995a00e70a2d76eb8482ed7ab",
+   "date": "2026-12-08T10:28:52-08:00",
+   "subject": "fix(batches): ignore stale rebuilt-on marks",
+   "src": [
+    "src/core/batches/combine.ts",
+    "src/core/batches/line.ts",
+    "src/core/batches/rebuild.ts"
+   ],
+   "tests": [
+    "src/core/batches/combine.test.ts",
+    "src/core/batches/line.test.ts",
+    "src/core/batches/practice.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/ignore-merged-batch-rebuild-marks.json",
+    "src/core/batches/combine.test.ts",
+    "src/core/batches/combine.ts",
+    "src/core/batches/line.test.ts",
+    "src/core/batches/line.ts",
+    "src/core/batches/practice.test.ts",
+    "src/core/batches/rebuild.ts"
+   ]
+  },
+  {
+   "hash": "7426362deafb5a4d3e8812b68a74f2719d05f5ec",
+   "date": "2026-12-13T14:44:52-08:00",
+   "subject": "fix(secrets): take down code and use cards an earlier run left as Secrets starts",
+   "src": [
+    "src/core/secrets/enrollments.ts",
+    "src/core/secrets/settings.ts",
+    "src/core/secrets/wiring.ts",
+    "src/shared/secrets.ts"
+   ],
+   "tests": [
+    "src/core/secrets/wiring.restart.test.ts"
+   ],
+   "all": [
+    "docs/secrets.md",
+    "release-notes/changes/secrets-cards-end-at-restart.json",
+    "src/core/secrets/enrollments.ts",
+    "src/core/secrets/settings.ts",
+    "src/core/secrets/wiring.restart.test.ts",
+    "src/core/secrets/wiring.ts",
+    "src/shared/secrets.ts"
+   ]
+  },
+  {
+   "hash": "78c9c3250611c086c2f256d26dbab5f0966fd7a1",
+   "date": "2026-11-30T22:14:44-08:00",
+   "subject": "fix(integrations): keep a Not now's turn-down in the write that resolves its card",
+   "src": [
+    "src/core/integrations/index.ts",
+    "src/core/integrations/service.ts",
+    "src/core/orchestrator/cardWriteAsks.ts"
+   ],
+   "tests": [
+    "src/core/integrations/insideJob.test.ts",
+    "src/core/orchestrator/cardActions.test.ts",
+    "src/core/orchestrator/integrationAsks.test.ts"
+   ],
+   "all": [
+    "docs/integrations.md",
+    "release-notes/changes/decline-kept-with-click.json",
+    "src/core/integrations/index.ts",
+    "src/core/integrations/insideJob.test.ts",
+    "src/core/integrations/service.ts",
+    "src/core/orchestrator/cardActions.test.ts",
+    "src/core/orchestrator/cardWriteAsks.ts",
+    "src/core/orchestrator/integrationAsks.test.ts"
+   ]
+  },
+  {
+   "hash": "7e9a983e6600177f0f19ce44135eb084a985ac0f",
+   "date": "2026-12-09T05:10:45Z",
+   "subject": "fix(batch): confirm a story on its branch once its own pull request closed unmerged",
+   "src": [
+    "src/core/orchestrator/changePresentations.ts",
+    "src/core/orchestrator/closedStoryPull.ts",
+    "src/core/orchestrator/mergeCardSteps.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatchChange.ownPull.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/closed-own-pull-joins-batch.json",
+    "src/core/orchestrator/changePresentations.ts",
+    "src/core/orchestrator/closedStoryPull.ts",
+    "src/core/orchestrator/mergeCardSteps.ts",
+    "src/core/orchestrator/ownBatchChange.ownPull.test.ts",
+    "tests/helpers/ownBatchChangeHome.ts"
+   ]
+  },
+  {
+   "hash": "86fd9c6f21d2531ca3f29eb85843a50c07c050dc",
+   "date": "2026-11-23T12:01:24-08:00",
+   "subject": "fix(automation): refuse a start that names no run when a turn read several",
+   "src": [
+    "src/core/orchestrator/askAttribution.ts",
+    "src/core/orchestrator/askCapture.ts",
+    "src/core/prompts/contract-revisions/automation-start-names-its-run.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.capture.test.ts"
+   ],
+   "all": [
+    "docs/automation.md",
+    "docs/card-authoring.md",
+    "release-notes/changes/automation-start-names-its-run.json",
+    "src/core/orchestrator/askAttribution.ts",
+    "src/core/orchestrator/askCapture.ts",
+    "src/core/orchestrator/firstmateAgent.capture.test.ts",
+    "src/core/prompts/contract-revisions/automation-start-names-its-run.md"
+   ]
+  },
+  {
+   "hash": "8e277ed24276e8c9377f06f647731e723bbd22e1",
+   "date": "2026-11-29T18:13:12-08:00",
+   "subject": "fix(helper): end a waiting request when a crewmate on another computer is interrupted",
+   "src": [
+    "src/core/claude/claudeTaskTools.ts",
+    "src/core/helper/sessionHost.ts",
+    "src/core/helper/toolCallbacks.ts",
+    "src/core/orchestrator/costLimits.ts"
+   ],
+   "tests": [
+    "src/core/helper/sessionHostDeadlines.test.ts"
+   ],
+   "all": [
+    "docs/claude-client.md",
+    "docs/helper.md",
+    "docs/usage.md",
+    "release-notes/changes/interrupt-ends-waiting-request.json",
+    "src/core/claude/claudeTaskTools.ts",
+    "src/core/helper/sessionHost.ts",
+    "src/core/helper/sessionHostDeadlines.test.ts",
+    "src/core/helper/toolCallbacks.ts",
+    "src/core/orchestrator/costLimits.ts"
+   ]
+  },
+  {
+   "hash": "8e810913670b8d3a97bed3a04f73db327c35c34b",
+   "date": "2026-12-14T02:55:12-08:00",
+   "subject": "fix(crew): keep a bare acknowledgement from ending a waiting task",
+   "src": [
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/pi/crewTools.ts",
+    "src/core/pi/crewmateTaskTools.ts",
+    "src/core/prompts/contract-revisions/acknowledgement-ends-nothing.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/wakes.words.crewmate.test.ts"
+   ],
+   "all": [
+    "docs/card-threads.md",
+    "docs/task-record.md",
+    "release-notes/changes/acknowledgment-ends-no-task.json",
+    "src/core/orchestrator/captainWakes.ts",
+    "src/core/orchestrator/wakes.words.crewmate.test.ts",
+    "src/core/pi/crewTools.ts",
+    "src/core/pi/crewmateTaskTools.ts",
+    "src/core/prompts/contract-revisions/acknowledgement-ends-nothing.md"
+   ]
+  },
+  {
+   "hash": "9d2b64dce89e0c8f5e282ab5fbd7c318f7ec2319",
+   "date": "2026-12-04T21:03:58-08:00",
+   "subject": "fix(load): make waiting in the load line cheap",
+   "src": [
+    "src/core/axi/channel.ts",
+    "src/core/axi/cli.ts",
+    "src/core/placed/loadLine.ts"
+   ],
+   "tests": [
+    "src/core/axi/channel.test.ts",
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts"
+   ],
+   "all": [
+    "docs/axi-commands.md",
+    "docs/heavy-runs.md",
+    "release-notes/changes/cheap-load-line-wait.json",
+    "src/core/axi/channel.test.ts",
+    "src/core/axi/channel.ts",
+    "src/core/axi/cli.ts",
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLine.ts"
+   ]
+  },
+  {
+   "hash": "a2c0003d676041ee039717526b7e47a02a6e9566",
+   "date": "2026-12-09T05:36:40-08:00",
+   "subject": "fix(standby): keep each copy's files by size and hash, not their last bytes",
+   "src": [
+    "src/core/standby/copyPacks.ts",
+    "src/core/standby/known.ts",
+    "src/core/standby/stream.ts"
+   ],
+   "tests": [
+    "src/core/standby/known.test.ts",
+    "src/core/standby/standby.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "release-notes/changes/standby-copy-memory.json",
+    "src/core/standby/copyPacks.ts",
+    "src/core/standby/known.test.ts",
+    "src/core/standby/known.ts",
+    "src/core/standby/standby.test.ts",
+    "src/core/standby/stream.ts"
+   ]
+  },
+  {
+   "hash": "a51f2dda7225df4604402332dc09107313f38c77",
+   "date": "2026-11-24T11:44:18-08:00",
+   "subject": "fix(reset): wait for returned working copies before undoing project links",
+   "src": [
+    "src/core/dispatcher/resetHandlers.ts",
+    "src/core/reset/prepare.ts",
+    "src/core/workspace/workspaceService.ts"
+   ],
+   "tests": [
+    "src/core/reset/prepare.test.ts"
+   ],
+   "all": [
+    "docs/reset.md",
+    "release-notes/changes/reset-waits-for-pooled-copies.json",
+    "src/core/dispatcher/resetHandlers.ts",
+    "src/core/reset/prepare.test.ts",
+    "src/core/reset/prepare.ts",
+    "src/core/workspace/workspaceService.ts"
+   ]
+  },
+  {
+   "hash": "a63f4fba1ecf9033b3f09b4a142946a9692ceeae",
+   "date": "2026-12-11T11:00:42-08:00",
+   "subject": "fix(batches): keep a sent-back change from resting until its crewmate answers it",
+   "src": [
+    "src/core/orchestrator/deliveryWakes.ts",
+    "src/core/orchestrator/mergeAuthorization.ts",
+    "src/core/orchestrator/ownBatches.ts",
+    "src/core/storage/taskRecordTypes.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatches.test.ts",
+    "src/core/orchestrator/sendBackRest.bounded.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/sent-back-change-wakes-its-crewmate.json",
+    "src/core/orchestrator/deliveryWakes.ts",
+    "src/core/orchestrator/mergeAuthorization.ts",
+    "src/core/orchestrator/ownBatches.test.ts",
+    "src/core/orchestrator/ownBatches.ts",
+    "src/core/orchestrator/sendBackRest.bounded.test.ts",
+    "src/core/storage/taskRecordTypes.ts"
+   ]
+  },
+  {
+   "hash": "aa6ad078af10d11eee25ef7cdf2b474e15ae5498",
+   "date": "2026-12-09T09:24:19Z",
+   "subject": "fix(batches): keep a rebuild instruction until the rebuilt version comes back",
+   "src": [
+    "src/core/batches/line.ts",
+    "src/core/batches/practice.ts",
+    "src/core/batches/rebuild.ts",
+    "src/core/orchestrator/deliveryWakes.ts"
+   ],
+   "tests": [
+    "src/core/batches/batches.rebuild.test.ts",
+    "src/core/batches/practice.test.ts",
+    "src/core/orchestrator/wakes.words.batches.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/keep-rebuild-until-it-returns.json",
+    "src/core/batches/batches.rebuild.test.ts",
+    "src/core/batches/line.ts",
+    "src/core/batches/practice.test.ts",
+    "src/core/batches/practice.ts",
+    "src/core/batches/rebuild.ts",
+    "src/core/orchestrator/deliveryWakes.ts",
+    "src/core/orchestrator/wakes.words.batches.test.ts"
+   ]
+  },
+  {
+   "hash": "aaed261780a897713a793393319a51d274071b98",
+   "date": "2026-12-12T12:31:43-08:00",
+   "subject": "fix(load): keep a heavy run reserved right after it starts",
+   "src": [
+    "src/core/axi/channel.ts",
+    "src/core/placed/loadLine.ts",
+    "src/core/placed/loadWords.ts"
+   ],
+   "tests": [
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLineOrder.test.ts"
+   ],
+   "all": [
+    "docs/heavy-runs.md",
+    "release-notes/changes/heavy-run-kept-after-admission.json",
+    "src/core/axi/channel.ts",
+    "src/core/placed/loadLine.integration.test.ts",
+    "src/core/placed/loadLine.test.ts",
+    "src/core/placed/loadLine.ts",
+    "src/core/placed/loadLineOrder.test.ts",
+    "src/core/placed/loadWords.ts"
+   ]
+  },
+  {
+   "hash": "b0efdfb23068f05093b336abfd79c1bf0381bc0f",
+   "date": "2026-12-02T15:06:43-08:00",
+   "subject": "fix(cards): bring a held crewmate card up on show-card",
+   "src": [
+    "src/core/orchestrator/cardRelease.ts",
+    "src/core/orchestrator/cardService.ts",
+    "src/core/prompts/cardContract.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/cardService.showHeld.test.ts"
+   ],
+   "all": [
+    "docs/card-evidence.md",
+    "docs/card-threads.md",
+    "release-notes/changes/show-held-crewmate-card.json",
+    "src/core/orchestrator/cardRelease.ts",
+    "src/core/orchestrator/cardService.showHeld.test.ts",
+    "src/core/orchestrator/cardService.ts",
+    "src/core/prompts/cardContract.ts"
+   ]
+  },
+  {
+   "hash": "b22d84b300d5a6a48e2259299ffcb83546a237b7",
+   "date": "2026-12-04T11:51:35-08:00",
+   "subject": "fix(forge): preserve attribution across same-account sign-ins",
+   "src": [
+    "src/core/forge/signIns.ts",
+    "src/core/orchestrator/homeCrew.ts",
+    "src/shared/actions.ts",
+    "src/shared/integrationActions.ts"
+   ],
+   "tests": [
+    "src/core/forge/signIns.test.ts",
+    "src/core/helper/sessionHost.test.ts",
+    "src/core/orchestrator/crewSessions.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "src/core/forge/signIns.test.ts",
+    "src/core/forge/signIns.ts",
+    "src/core/helper/sessionHost.test.ts",
+    "src/core/orchestrator/crewSessions.test.ts",
+    "src/core/orchestrator/homeCrew.ts",
+    "src/shared/actions.ts",
+    "src/shared/integrationActions.ts"
+   ]
+  },
+  {
+   "hash": "b48aee2408e5b596778d3d077045f06332d26f47",
+   "date": "2026-11-26T03:17:17-08:00",
+   "subject": "fix(cards): keep a crewmate's own decline on cards from another computer",
+   "src": [
+    "src/core/session/tools.ts",
+    "src/shared/contract-changes/card-action-declines.md",
+    "src/shared/work.ts"
+   ],
+   "tests": [
+    "src/core/placed/placedCallbacks.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/contract.json",
+    "docs/contract.md",
+    "release-notes/changes/own-decline-from-another-computer.json",
+    "release-notes/pictures/own-decline-from-another-computer-dark.webp",
+    "release-notes/pictures/own-decline-from-another-computer-light.webp",
+    "src/core/placed/placedCallbacks.test.ts",
+    "src/core/session/tools.ts",
+    "src/shared/contract-changes/card-action-declines.md",
+    "src/shared/work.ts"
+   ]
+  },
+  {
+   "hash": "b50ccc05f2d9bcf3917f379a25f50260bfaf6ab6",
+   "date": "2026-11-27T17:18:18-08:00",
+   "subject": "fix(firstmate): count started work for every message it names and say a mid-turn relay's card is still coming",
+   "src": [
+    "src/core/orchestrator/askAttribution.ts",
+    "src/core/orchestrator/reportSorting.ts",
+    "src/core/orchestrator/reportWakes.ts",
+    "src/core/prompts/contract-revisions/work-names-every-message.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewTurns.whoseTurn.test.ts",
+    "src/core/orchestrator/firstmateAgent.answerCount.test.ts"
+   ],
+   "all": [
+    "docs/report-sort.md",
+    "docs/task-capture.md",
+    "release-notes/changes/work-names-every-message.json",
+    "src/core/orchestrator/askAttribution.ts",
+    "src/core/orchestrator/crewTurns.whoseTurn.test.ts",
+    "src/core/orchestrator/firstmateAgent.answerCount.test.ts",
+    "src/core/orchestrator/reportSorting.ts",
+    "src/core/orchestrator/reportWakes.ts",
+    "src/core/prompts/contract-revisions/work-names-every-message.md"
+   ]
+  },
+  {
+   "hash": "b81afb9c24995b76aa3fad99fd6399d9a0edca36",
+   "date": "2026-11-27T17:18:18-08:00",
+   "subject": "fix(crew): find a steer refused before a remote turn starts by its words, not as the newest",
+   "src": [
+    "src/core/orchestrator/crewSteer.ts",
+    "src/core/orchestrator/crewTurn.ts",
+    "src/core/orchestrator/crewTurns.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/crewTurns.test.ts"
+   ],
+   "all": [
+    "docs/inbox.md",
+    "release-notes/changes/refused-steer-by-order.json",
+    "src/core/orchestrator/crewSteer.ts",
+    "src/core/orchestrator/crewTurn.ts",
+    "src/core/orchestrator/crewTurns.test.ts",
+    "src/core/orchestrator/crewTurns.ts"
+   ]
+  },
+  {
+   "hash": "bb0472b490e39e3e9bacdfcdcbfccfea66177bba",
+   "date": "2026-12-08T10:28:52-08:00",
+   "subject": "fix(routing): offer listed models by placement when an allowance is spent",
+   "src": [
+    "src/core/quota/catalog.ts",
+    "src/core/routing/modelSlots.ts",
+    "src/core/routing/router.ts",
+    "src/core/routing/spentAllowance.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/spentStarts.test.ts",
+    "src/core/routing/router.test.ts",
+    "src/core/routing/spentAllowance.test.ts"
+   ],
+   "all": [
+    "docs/routing.md",
+    "release-notes/changes/spent-start-offers-listed-models.json",
+    "src/core/orchestrator/spentStarts.test.ts",
+    "src/core/quota/catalog.ts",
+    "src/core/routing/modelSlots.ts",
+    "src/core/routing/router.test.ts",
+    "src/core/routing/router.ts",
+    "src/core/routing/spentAllowance.test.ts",
+    "src/core/routing/spentAllowance.ts",
+    "tests/helpers/crewHarness.ts",
+    "tests/helpers/spentClaudeRouter.ts"
+   ]
+  },
+  {
+   "hash": "c3ce3771721eaea5f291bb182637e4b897333d0c",
+   "date": "2026-12-13T14:44:52-08:00",
+   "subject": "fix(standby): copy each WAL database without holding it whole in memory",
+   "src": [
+    "src/core/standby/keeper.ts",
+    "src/core/standby/pinnedCopy.ts",
+    "src/core/standby/stream.ts"
+   ],
+   "tests": [
+    "src/core/standby/pinnedCopy.test.ts",
+    "src/core/standby/standby.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "release-notes/changes/standby-large-record-copy.json",
+    "src/core/standby/keeper.ts",
+    "src/core/standby/pinnedCopy.test.ts",
+    "src/core/standby/pinnedCopy.ts",
+    "src/core/standby/standby.test.ts",
+    "src/core/standby/stream.ts"
+   ]
+  },
+  {
+   "hash": "c74bcb2941005d18f8dffef501d55d5cedca52d9",
+   "date": "2026-12-13T18:44:11-08:00",
+   "subject": "fix(merge): run a kept merge soon after GitHub's branch rules let go",
+   "src": [
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/checkWatch.ts",
+    "src/core/orchestrator/mergeAuthorization.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/checkWatch.test.ts",
+    "src/core/orchestrator/mergeAuthorization.test.ts",
+    "src/core/orchestrator/settleOwners.keptMerge.test.ts"
+   ],
+   "all": [
+    "docs/delivery-rigor.md",
+    "docs/forge.md",
+    "release-notes/changes/kept-merge-after-branch-rules.json",
+    "src/core/orchestrator/changeChecks.ts",
+    "src/core/orchestrator/checkWatch.test.ts",
+    "src/core/orchestrator/checkWatch.ts",
+    "src/core/orchestrator/mergeAuthorization.test.ts",
+    "src/core/orchestrator/mergeAuthorization.ts",
+    "src/core/orchestrator/settleOwners.keptMerge.test.ts"
+   ]
+  },
+  {
+   "hash": "d1dd145ced654c5b42e14bd8621d3cdd405f4636",
+   "date": "2026-11-26T16:52:55-08:00",
+   "subject": "fix(crew): hand a quick answer's ask to act back to be done",
+   "src": [
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/personal/sequencesSkill.ts",
+    "src/core/pi/piResources.ts",
+    "src/core/prompts/contract-revisions/quick-answers-hand-back-acts.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/intentBrief.test.ts"
+   ],
+   "all": [
+    "docs/kind-classifier.md",
+    "docs/routing.md",
+    "docs/sequences.md",
+    "release-notes/changes/quick-answers-hand-back-acts.json",
+    "src/core/orchestrator/intentBrief.test.ts",
+    "src/core/orchestrator/intentBrief.ts",
+    "src/core/personal/sequencesSkill.ts",
+    "src/core/pi/piResources.ts",
+    "src/core/prompts/contract-revisions/quick-answers-hand-back-acts.md"
+   ]
+  },
+  {
+   "hash": "d41d8314010849ffaa1a9c76a4dce738ef70b470",
+   "date": "2026-11-23T16:59:38-08:00",
+   "subject": "fix(reviews): review and prove the commit the builder checked out",
+   "src": [
+    "src/core/orchestrator/checkedOutHead.ts",
+    "src/core/orchestrator/intake.ts",
+    "src/core/orchestrator/reportIntake.ts",
+    "src/core/orchestrator/reviews.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/reviews.test.ts",
+    "src/core/orchestrator/reviews.wakes.test.ts",
+    "src/core/placed/placedWorkingCopies.test.ts"
+   ],
+   "all": [
+    "docs/delivery-rigor.md",
+    "docs/helper.md",
+    "release-notes/changes/review-reads-checked-out-commit.json",
+    "src/core/orchestrator/checkedOutHead.ts",
+    "src/core/orchestrator/intake.ts",
+    "src/core/orchestrator/reportIntake.ts",
+    "src/core/orchestrator/reviews.test.ts",
+    "src/core/orchestrator/reviews.ts",
+    "src/core/orchestrator/reviews.wakes.test.ts",
+    "src/core/placed/placedWorkingCopies.test.ts"
+   ]
+  },
+  {
+   "hash": "d4a3edb4c7d87bf47ff1d31b0fba18daf4c813b3",
+   "date": "2026-12-06T03:46:07-08:00",
+   "subject": "fix(cards): keep declined questions settled against repeats",
+   "src": [
+    "src/core/orchestrator/answeredQuestion.ts",
+    "src/core/orchestrator/cardEmit.ts",
+    "src/core/prompts/contract-revisions/declined-question-settles.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/answeredQuestion.bounded.test.ts",
+    "src/core/orchestrator/answeredQuestion.crew.test.ts",
+    "src/core/orchestrator/answeredQuestion.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "docs/card-threads.md",
+    "release-notes/changes/declined-question-stays-answered.json",
+    "src/core/orchestrator/answeredQuestion.bounded.test.ts",
+    "src/core/orchestrator/answeredQuestion.crew.test.ts",
+    "src/core/orchestrator/answeredQuestion.test.ts",
+    "src/core/orchestrator/answeredQuestion.ts",
+    "src/core/orchestrator/cardEmit.ts",
+    "src/core/prompts/contract-revisions/declined-question-settles.md"
+   ]
+  },
+  {
+   "hash": "d72405b759a19e55ae9c15a5ef0e1f2173d63670",
+   "date": "2026-12-03T16:36:14-08:00",
+   "subject": "fix(firstmate): name the started task's key and title, and take keys in steer and interrupt",
+   "src": [
+    "src/core/orchestrator/firstmateTools.ts",
+    "src/core/pi/crewTools.ts",
+    "src/core/prompts/contract-revisions/start-names-key-steer-takes-key.md"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.capture.test.ts",
+    "src/core/orchestrator/firstmateAgent.tools.test.ts"
+   ],
+   "all": [
+    "release-notes/changes/start-answer-names-task-key.json",
+    "src/core/orchestrator/firstmateAgent.capture.test.ts",
+    "src/core/orchestrator/firstmateAgent.tools.test.ts",
+    "src/core/orchestrator/firstmateTools.ts",
+    "src/core/pi/crewTools.ts",
+    "src/core/prompts/contract-revisions/start-names-key-steer-takes-key.md"
+   ]
+  },
+  {
+   "hash": "dbaad6dd3cdc994a98c37b26c415b7641f8f3696",
+   "date": "2026-12-03T13:30:54-08:00",
+   "subject": "fix(firstmate): keep the answer retry when the only reply is a comment on another card",
+   "src": [
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTaskTools.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.answerCount.test.ts",
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts"
+   ],
+   "all": [
+    "docs/task-capture.md",
+    "release-notes/changes/comment-is-not-an-answer.json",
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.answerCount.test.ts",
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTaskTools.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ]
+  },
+  {
+   "hash": "de507e8a8b914aeefe79429151372ca974ce24b9",
+   "date": "2026-11-30T12:36:40-08:00",
+   "subject": "fix(projects): stop re-reading a held batch's record on every project read",
+   "src": [
+    "src/core/orchestrator/inPlaceWork.ts",
+    "src/core/services.ts",
+    "src/core/workspace/repoRegistry.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/inPlaceWork.test.ts",
+    "src/core/workspace/repoRegistry.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "docs/runbooks.md",
+    "docs/task-record.md",
+    "release-notes/changes/held-batch-pauses.json",
+    "src/core/orchestrator/inPlaceWork.test.ts",
+    "src/core/orchestrator/inPlaceWork.ts",
+    "src/core/services.ts",
+    "src/core/workspace/repoRegistry.test.ts",
+    "src/core/workspace/repoRegistry.ts"
+   ]
+  },
+  {
+   "hash": "e24d6974bc3f9c5be3e053ff04cd950f673ac255",
+   "date": "2026-12-04T17:16:58-08:00",
+   "subject": "fix(firstmate): let a running turn name a message steered into it",
+   "src": [
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts"
+   ],
+   "all": [
+    "docs/antigravity-client.md",
+    "docs/task-capture.md",
+    "release-notes/changes/antigravity-mid-turn-message-answered-once.json",
+    "src/core/orchestrator/answerDeliveryCheck.ts",
+    "src/core/orchestrator/firstmateAgent.delivery.test.ts",
+    "src/core/orchestrator/firstmateAgent.ts",
+    "src/core/orchestrator/firstmateTools.ts"
+   ]
+  },
+  {
+   "hash": "e30bab77eb7e68e387f4fd606f1d438adf2fde98",
+   "date": "2026-11-26T16:52:55-08:00",
+   "subject": "fix(automation): give the first mate each automation's last run and failing mark",
+   "src": [
+    "src/core/prompts/contract-revisions/automation-last-run.md",
+    "src/shared/actions.ts",
+    "src/shared/automationActionValue.ts"
+   ],
+   "tests": [
+    "src/core/core.settings.test.ts",
+    "src/shared/actions.test.ts"
+   ],
+   "all": [
+    "docs/automation.md",
+    "release-notes/changes/automation-last-run-firstmate.json",
+    "src/core/core.settings.test.ts",
+    "src/core/prompts/contract-revisions/automation-last-run.md",
+    "src/shared/actions.test.ts",
+    "src/shared/actions.ts",
+    "src/shared/automationActionValue.ts"
+   ]
+  },
+  {
+   "hash": "e5441b6df45bb3ef13e6ec16e58a2d202c30a9b9",
+   "date": "2026-11-30T20:24:43-08:00",
+   "subject": "fix(usage): judge ChatGPT sign-in re-reads against its measured cache lifetime",
+   "src": [
+    "src/core/pi/piEvents.ts",
+    "src/core/pi/requestObserver.ts",
+    "src/shared/events.ts"
+   ],
+   "tests": [
+    "src/core/pi/requestObserver.test.ts"
+   ],
+   "all": [
+    "docs/model-lists.md",
+    "docs/usage.md",
+    "release-notes/changes/chatgpt-cache-lifetime.json",
+    "src/core/pi/piEvents.ts",
+    "src/core/pi/requestObserver.test.ts",
+    "src/core/pi/requestObserver.ts",
+    "src/shared/events.ts"
+   ]
+  },
+  {
+   "hash": "ebb2fa8954c0f540e8b111e65e604b9b46674955",
+   "date": "2026-12-12T07:06:40-08:00",
+   "subject": "fix(cards): a sent reply empties the card draft's words in the same request",
+   "src": [
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/orchestrator/cardDrafts.ts",
+    "src/core/orchestrator/crewSupervisorOptions.ts",
+    "src/core/orchestrator/homeCrew.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/cardDrafts.test.ts"
+   ],
+   "all": [
+    "docs/card-authoring.md",
+    "release-notes/changes/sent-reply-stays-out-of-field.json",
+    "src/core/orchestrator/cardActions.ts",
+    "src/core/orchestrator/cardDrafts.test.ts",
+    "src/core/orchestrator/cardDrafts.ts",
+    "src/core/orchestrator/crewSupervisorOptions.ts",
+    "src/core/orchestrator/homeCrew.ts",
+    "tests/helpers/crewHarness.ts"
+   ]
+  },
+  {
+   "hash": "eceddf35d1aed781e1644fb7e4b634cd35e2a17b",
+   "date": "2026-12-07T00:08:50-08:00",
+   "subject": "fix(idle-ladder): rest a kept merge in line only at the task's current version",
+   "src": [
+    "src/core/orchestrator/idleLadder.ts",
+    "src/core/orchestrator/mergeAuthorization.ts",
+    "src/core/orchestrator/reportSort.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/idleLadder.mergeLine.test.ts",
+    "src/core/orchestrator/lineWait.bounded.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "docs/report-sort.md",
+    "release-notes/changes/line-wait-current-version.json",
+    "src/core/orchestrator/idleLadder.mergeLine.test.ts",
+    "src/core/orchestrator/idleLadder.ts",
+    "src/core/orchestrator/lineWait.bounded.test.ts",
+    "src/core/orchestrator/mergeAuthorization.ts",
+    "src/core/orchestrator/reportSort.ts"
+   ]
+  },
+  {
+   "hash": "f203c57e0a0601ac0ada886b82e350754a032c9f",
+   "date": "2026-12-14T16:26:11-08:00",
+   "subject": "fix(standby): walk and compare the record on a kept thread, off the main thread",
+   "src": [
+    "src/core/homeMove/record.ts",
+    "src/core/standby/lookThread.ts",
+    "src/core/standby/stream.ts"
+   ],
+   "tests": [
+    "src/core/standby/lookThread.test.ts",
+    "src/core/standby/standby.test.ts"
+   ],
+   "all": [
+    "docs/devices.md",
+    "docs/freeze-recorder.md",
+    "release-notes/changes/standby-look-over-off-main-thread.json",
+    "src/core/homeMove/record.ts",
+    "src/core/standby/lookThread.test.ts",
+    "src/core/standby/lookThread.ts",
+    "src/core/standby/standby.test.ts",
+    "src/core/standby/stream.ts"
+   ]
+  },
+  {
+   "hash": "f215b27e067458a170ade4e11788867a314ef5f0",
+   "date": "2026-12-13T14:44:52-08:00",
+   "subject": "fix(runbooks): list runbooks, read wakes and find story sections in the last walk",
+   "src": [
+    "src/core/orchestrator/crewmatePrograms.ts",
+    "src/core/orchestrator/settleCardFacts.ts",
+    "src/core/personal/appPanelsServed.ts",
+    "src/core/runbooks/runbooks.ts"
+   ],
+   "tests": [
+    "src/core/runbooks/runbooks.scanReads.test.ts"
+   ],
+   "all": [
+    "docs/runbooks.md",
+    "release-notes/changes/runbook-reads-kept-walk.json",
+    "src/core/orchestrator/crewmatePrograms.ts",
+    "src/core/orchestrator/settleCardFacts.ts",
+    "src/core/personal/appPanelsServed.ts",
+    "src/core/runbooks/runbooks.scanReads.test.ts",
+    "src/core/runbooks/runbooks.ts"
+   ]
+  },
+  {
+   "hash": "f59fcda3bff1e5cd7cd430578e7280f7d6d3e375",
+   "date": "2026-12-09T23:10:47-08:00",
+   "subject": "fix(routing): a work computer's spent sign-in reads spent, never as missing",
+   "src": [
+    "src/core/computers/accountChoice.ts",
+    "src/core/routing/accountRouter.ts",
+    "src/core/routing/computerPool.ts"
+   ],
+   "tests": [
+    "src/core/routing/computerPool.test.ts",
+    "src/core/routing/heldSpentThere.test.ts"
+   ],
+   "all": [
+    "docs/helper.md",
+    "docs/routing.md",
+    "release-notes/changes/spent-sign-in-on-work-computer.json",
+    "src/core/computers/accountChoice.ts",
+    "src/core/routing/accountRouter.ts",
+    "src/core/routing/computerPool.test.ts",
+    "src/core/routing/computerPool.ts",
+    "src/core/routing/heldSpentThere.test.ts"
+   ]
+  },
+  {
+   "hash": "ff4fe52980941c0f1dc7d39cfbd5bee6433924ef",
+   "date": "2026-11-26T10:54:17-08:00",
+   "subject": "fix(batches): confirm a held batch's fix on its branch while the batch is selected",
+   "src": [
+    "src/core/orchestrator/changeContext.ts",
+    "src/core/orchestrator/changePublication.ts",
+    "src/core/orchestrator/workShape.ts"
+   ],
+   "tests": [
+    "src/core/orchestrator/ownBatchChange.test.ts"
+   ],
+   "all": [
+    "docs/forge.md",
+    "release-notes/changes/batch-fix-joins-its-batch.json",
+    "src/core/orchestrator/changeContext.ts",
+    "src/core/orchestrator/changePublication.ts",
+    "src/core/orchestrator/ownBatchChange.test.ts",
+    "src/core/orchestrator/workShape.ts",
+    "tests/helpers/batchHost.ts"
+   ]
+  }
+ ]
+}
